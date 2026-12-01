@@ -2,139 +2,76 @@
   "events": [
     {
       "all_day": false,
-      "city": "San Francisco",
-      "ends_at": "2026-12-01T21:00:00-08:00",
-      "id": "evt_1f5aad4c1a002027",
-      "last_verified_at": "2026-11-30T14:06:50Z",
-      "neighborhood": "Civic Center",
-      "official_url": "https://longnow.org/talks/02026-prelinger/",
-      "price_note": null,
-      "radar": false,
-      "source_name": "Long Now",
-      "starts_at": "2026-12-01T19:00:00-08:00",
-      "tags": [
-        "media archaeology",
-        "archival film",
-        "city history",
-        "participatory"
-      ],
-      "title": "Rick Prelinger: Lost Landscapes 02026",
-      "why": "A noisy, audience-participation screening from the Prelinger archive: city memory, obsolete media, infrastructure, and the people who recognize what the film uncovers."
-    },
-    {
-      "all_day": false,
       "city": "Oakland",
-      "ends_at": "2026-12-03T21:00:00-08:00",
-      "id": "evt_65703dbf93776bb8",
-      "last_verified_at": "2026-11-30T14:06:50Z",
+      "ends_at": null,
+      "id": "evt_1b49457200574015",
+      "last_verified_at": "2026-12-01T14:05:47Z",
       "neighborhood": null,
-      "official_url": "https://www.thingamajigs.org/programs/calendar/2026/12/3/thingamajigs-performance-group-at-the-do-over-series",
-      "price_note": "$10",
+      "official_url": "https://www.shapeshifterscinema.com/",
+      "price_note": "$10; member discount available",
       "radar": false,
-      "source_name": "Thingamajigs",
+      "source_name": "Shapeshifters Cinema",
       "starts_at": "2026-12-03T19:00:00-08:00",
       "tags": [
+        "experimental film",
         "expanded cinema",
-        "experimental music",
-        "16mm",
+        "improvised music",
         "electronics"
       ],
-      "title": "Thingamajigs Performance Group at the Do-Over Series",
-      "why": "The clearest East Bay cross-wire this week: paracinematic electronics, glass and reed instruments, improvised music, and live 16mm interventions."
+      "title": "Do-Over Music Series: Weeks / Thingamajigs",
+      "why": "Expanded cinema, handmade electronics, glass and reeds collide with live improvisation in a tiny DIY moving-image room."
     },
     {
       "all_day": false,
       "city": "San Francisco",
-      "ends_at": null,
-      "id": "evt_cd6c7bc1f4a2d126",
-      "last_verified_at": "2026-11-30T14:06:50Z",
-      "neighborhood": "Mission District",
-      "official_url": "https://grayarea.org/event/in-darkness-and-secrecy/",
-      "price_note": null,
+      "ends_at": "2026-12-04T21:00:00-08:00",
+      "id": "evt_7096404fd5da955c",
+      "last_verified_at": "2026-12-01T14:05:47Z",
+      "neighborhood": "Mission",
+      "official_url": "https://www.thelab.org/projects/2026/12/4/ff-in-sf-a-celebration-of-50-years-of-free-expression-with-franklin-furnace",
+      "price_note": "Free; no RSVP required",
       "radar": false,
-      "source_name": "Gray Area",
-      "starts_at": "2026-12-05T16:30:00-08:00",
+      "source_name": "The Lab",
+      "starts_at": "2026-12-04T19:00:00-08:00",
       "tags": [
-        "critical AI",
-        "media theory",
-        "speculative technology",
-        "conversation"
+        "experimental art",
+        "performance",
+        "artist books",
+        "archives"
       ],
-      "title": "In Darkness and Secrecy: The Silent Singularity",
-      "why": "Closest thing to the Deliria2 frequency on the calendar: a critical AI-and-media-theory thought experiment about intelligence, secrecy, first contact, and the internet."
+      "title": "FF in SF: A Celebration of 50 Years of Free Expression with Franklin Furnace",
+      "why": "A 50-year alternative-space anniversary with Martha Wilson, SFMOMA library history, a book signing, and a live performance."
     },
     {
       "all_day": false,
       "city": "Oakland",
-      "ends_at": null,
-      "id": "evt_6b0dfb057b3f39cb",
-      "last_verified_at": "2026-11-30T14:06:50Z",
+      "ends_at": "2026-12-05T17:00:00-08:00",
+      "id": "evt_8cda26f08a4a2e4c",
+      "last_verified_at": "2026-12-01T14:05:47Z",
       "neighborhood": null,
-      "official_url": "https://www.paramountoakland.org/tours",
-      "price_note": "$10 adult; $5 youth; ages 7 and under free",
+      "official_url": "https://www.eastsideartsalliance.org/calendar/holiday-art-book-fair",
+      "price_note": "Free community event",
       "radar": false,
-      "source_name": "Paramount Theatre",
-      "starts_at": "2026-12-05T10:00:00-08:00",
+      "source_name": "EastSide Arts Alliance",
+      "starts_at": "2026-12-05T12:00:00-08:00",
       "tags": [
-        "architecture",
-        "historic theater",
-        "behind the scenes",
-        "tour"
+        "art fair",
+        "books",
+        "poetry",
+        "community"
       ],
-      "title": "Paramount Theatre Public Tour",
-      "why": "A repeatable favorite for a reason: an interactive 90-minute chance to get inside Oakland's Art Deco theater rather than merely admire its frontage."
-    },
-    {
-      "all_day": false,
-      "city": "Oakland",
-      "ends_at": "2026-12-05T12:30:00-08:00",
-      "id": "evt_960f953b29024548",
-      "last_verified_at": "2026-11-30T14:06:50Z",
-      "neighborhood": "Jack London Square",
-      "official_url": "https://www.eventbrite.com/e/jack-londons-footsteps-historical-walking-tour-tickets-2004260409839",
-      "price_note": "Free; registration required and space is limited",
-      "radar": false,
-      "source_name": "Jack London Improvement District",
-      "starts_at": "2026-12-05T11:00:00-08:00",
-      "tags": [
-        "history walk",
-        "waterfront",
-        "Oakland history",
-        "free"
-      ],
-      "title": "Jack London's Footsteps: Historical Walking Tour",
-      "why": "A free, flat waterfront walk that ties Jack London, railroads, the Produce District, and port history together with a local guide."
-    },
-    {
-      "all_day": false,
-      "city": "Oakland",
-      "ends_at": "2026-12-05T21:30:00-08:00",
-      "id": "evt_cfac1b0990e71304",
-      "last_verified_at": "2026-11-30T14:06:50Z",
-      "neighborhood": "West Oakland",
-      "official_url": "https://dresherensemble.org/event/cahillmyers-duo/",
-      "price_note": null,
-      "radar": false,
-      "source_name": "Dresher Ensemble Studio",
-      "starts_at": "2026-12-05T19:30:00-08:00",
-      "tags": [
-        "experimental music",
-        "world premiere",
-        "contemporary piano",
-        "East Bay"
-      ],
-      "title": "Cahill-Myers Duo: 88+ Piano Series",
-      "why": "A close-up world premiere in an intimate West Oakland studio, with a two-piano program spanning Meredith Monk through a new Theresa Wong work."
+      "title": "Holiday Art & Book Fair",
+      "why": "A Deep East Oakland art-and-book fair with community artists, books, youth poets, an open mic, DJs, and live music."
     },
     {
       "all_day": false,
       "city": "Oakland",
       "ends_at": "2026-12-06T14:00:00-08:00",
       "id": "evt_822a56e742f17735",
-      "last_verified_at": "2026-11-30T14:06:50Z",
+      "last_verified_at": "2026-12-01T14:05:47Z",
       "neighborhood": null,
       "official_url": "https://museumca.org/event/omca-architecture-walk-and-talk-6/2026-12-06/",
-      "price_note": "Free; no reservation required",
+      "price_note": "Free; no reservations required",
       "radar": false,
       "source_name": "Oakland Museum of California",
       "starts_at": "2026-12-06T13:00:00-08:00",
@@ -142,18 +79,39 @@
         "architecture",
         "public access",
         "Oakland history",
-        "free"
+        "walk"
       ],
       "title": "OMCA Architecture Walk and Talk",
-      "why": "Free building-and-gardens tour by the Council on Architecture, with no reservation needed: precise public access to one of Oakland's landmark designs."
+      "why": "Directly in the public-access sweet spot: an hour inside OMCA's landmark building and gardens with Council on Architecture guides."
+    },
+    {
+      "all_day": false,
+      "city": "Oakland",
+      "ends_at": "2026-12-10T14:45:00-08:00",
+      "id": "evt_09af0c482cb5c7c2",
+      "last_verified_at": "2026-12-01T14:05:47Z",
+      "neighborhood": null,
+      "official_url": "https://www.oaklandheritage.org/events/december2026-fox-tour-130",
+      "price_note": "Advance registration required",
+      "radar": false,
+      "source_name": "Oakland Heritage Alliance",
+      "starts_at": "2026-12-10T13:30:00-08:00",
+      "tags": [
+        "architecture",
+        "historic theater",
+        "guided tour",
+        "Oakland history"
+      ],
+      "title": "Fox Oakland Tour: Inside and Out",
+      "why": "A 75-minute, inside-and-out Art Deco theater walk led by an architecture-trained guide—right in the Paramount-tour neighborhood of delight."
     },
     {
       "all_day": false,
       "city": "San Francisco",
       "ends_at": "2026-12-10T21:00:00-08:00",
       "id": "evt_0a2ca77563478d52",
-      "last_verified_at": "2026-11-30T14:06:50Z",
-      "neighborhood": "Mission District",
+      "last_verified_at": "2026-12-01T14:05:47Z",
+      "neighborhood": "Mission",
       "official_url": "https://www.thelab.org/projects/2026/12/10/flaming-creatures-the-films-of-jack-smith",
       "price_note": "$15; free or discounted for members",
       "radar": false,
@@ -161,19 +119,19 @@
       "starts_at": "2026-12-10T19:00:00-08:00",
       "tags": [
         "experimental film",
-        "16mm",
         "underground cinema",
+        "16mm",
         "queer history"
       ],
       "title": "Flaming Creatures: The Films of Jack Smith",
-      "why": "Essential underground-cinema history on 16mm: Jack Smith's unruly, handmade film universe was built to evade tidy categories."
+      "why": "A 16mm underground-film program around Jack Smith's unruly, participatory cinema, presented with Dirty Looks and SF Cinematheque."
     },
     {
       "all_day": false,
       "city": "Berkeley",
       "ends_at": "2026-12-12T20:30:00-08:00",
       "id": "evt_dd5f7bae6c3afb3d",
-      "last_verified_at": "2026-11-30T14:06:50Z",
+      "last_verified_at": "2026-12-01T14:05:47Z",
       "neighborhood": "UC Berkeley",
       "official_url": "https://dogbotic.com/live-events/2026/10/8/unsilentnight",
       "price_note": null,
@@ -181,80 +139,58 @@
       "source_name": "Dogbotic",
       "starts_at": "2026-12-12T19:00:00-08:00",
       "tags": [
-        "participatory sound",
         "sound art",
-        "night walk",
-        "DIY media"
+        "participatory",
+        "ambient",
+        "media art"
       ],
       "title": "Unsilent Night 2026",
-      "why": "A lovely piece of collective sound engineering: walkers become the orchestra by carrying one of four tracks through the campus."
-    },
-    {
-      "all_day": false,
-      "city": "Oakland",
-      "ends_at": "2026-12-13T15:00:00-08:00",
-      "id": "evt_d50705e5501d714c",
-      "last_verified_at": "2026-11-30T14:06:50Z",
-      "neighborhood": null,
-      "official_url": "https://bikeeastbay.org/event/bike-share-101-workshop-group-ride-14/",
-      "price_note": "Free; riders must be 18 or older for Lyft e-bikes",
-      "radar": false,
-      "source_name": "Bike East Bay",
-      "starts_at": "2026-12-13T13:00:00-08:00",
-      "tags": [
-        "community ride",
-        "bike share",
-        "Oakland",
-        "free"
-      ],
-      "title": "Bike Share 101 Workshop & Group Ride",
-      "why": "A genuinely accessible on-ramp to group riding: bike-share know-how indoors, then a loop on Lyft e-bikes; 18+ for the ride."
+      "why": "Bring a speaker or boombox and become one channel in a drifting four-track sound sculpture across the Berkeley campus."
     },
     {
       "all_day": false,
       "city": "San Francisco",
       "ends_at": "2026-12-15T20:30:00-08:00",
       "id": "evt_1009f071575cd99e",
-      "last_verified_at": "2026-11-30T14:06:50Z",
+      "last_verified_at": "2026-12-01T14:05:47Z",
       "neighborhood": null,
       "official_url": "https://luma.com/g37wu9ar",
-      "price_note": "Host approval required; exact address provided after registration",
+      "price_note": "Approval required; exact address shown after registration",
       "radar": true,
       "source_name": "DWeb",
       "starts_at": "2026-12-15T18:30:00-08:00",
       "tags": [
         "decentralized web",
         "digital preservation",
-        "local-first",
-        "community practice"
+        "workshops",
+        "local first"
       ],
       "title": "DWeb Weaving & Tooling, December 2026",
-      "why": "A small community-of-practice night for decentralized-web theory, grassroots archiving, local-first systems, and mutual-aid-minded tech — not startup theater."
+      "why": "A genuine counter-platform practice room for decentralized-web demos, grassroots archiving, local-first tools, resilience, autonomy, and mutualism."
     },
     {
       "all_day": false,
       "city": "San Francisco",
       "ends_at": "2026-12-20T14:00:00-08:00",
-      "id": "evt_9ed73e6ba60df802",
-      "last_verified_at": "2026-11-30T14:06:50Z",
-      "neighborhood": "Fisherman's Wharf",
+      "id": "evt_197bc7bf04c3953d",
+      "last_verified_at": "2026-12-01T14:05:47Z",
+      "neighborhood": null,
       "official_url": "https://luma.com/757om85p",
-      "price_note": "$10 suggested donation; museum admission is free; bring quarters",
+      "price_note": "$10 suggested donation; pay what you want; museum admission is free",
       "radar": true,
-      "source_name": "Gray Area Cybersentics",
+      "source_name": "Gray Area / Cybersentics",
       "starts_at": "2026-12-20T12:00:00-08:00",
       "tags": [
         "cybernetics",
         "media archaeology",
-        "algorithmic culture",
-        "book club",
-        "participatory"
+        "art tech",
+        "book club"
       ],
-      "title": "Cybersentics Book Club: Love Testers + Musée Mécanique Tour",
-      "why": "A direct Gray Area/Cybersentics match: test antique algorithmic compatibility machines, then talk about the biases and strange history behind quantifying love."
+      "title": "Cybersentics Book Club: Love Testers + Musee Mecanique Tour",
+      "why": "A dead-on Deliria2 fit: investigate antique love testers as precursors to dating algorithms, then try the machines together at Musee Mecanique."
     }
   ],
-  "generated_at": "2026-11-30T14:08:28Z",
+  "generated_at": "2026-12-01T14:06:59Z",
   "schema_version": 1,
   "timezone": "America/Los_Angeles"
 }
