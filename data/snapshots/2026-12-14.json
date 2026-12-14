@@ -1,0 +1,217 @@
+{
+  "events": [
+    {
+      "all_day": false,
+      "city": "Berkeley",
+      "ends_at": "2026-12-15T19:30:00-08:00",
+      "id": "evt_3d585d27602c2423",
+      "last_verified_at": "2026-12-14T14:08:46Z",
+      "neighborhood": "Downtown Berkeley",
+      "official_url": "https://bikeeastbay.org/event/car-free-happy-hour-dec-2026/",
+      "price_note": null,
+      "radar": false,
+      "source_name": "Bike East Bay",
+      "starts_at": "2026-12-15T17:30:00-08:00",
+      "tags": [
+        "community",
+        "bike culture",
+        "public transit",
+        "social"
+      ],
+      "title": "Car Free Happy Hour",
+      "why": "A deliberately sociable, all-welcome East Bay gathering for people who like bikes, buses, trains, and better city streets."
+    },
+    {
+      "all_day": false,
+      "city": "San Francisco",
+      "ends_at": "2026-12-15T20:30:00-08:00",
+      "id": "evt_1009f071575cd99e",
+      "last_verified_at": "2026-12-14T14:08:46Z",
+      "neighborhood": null,
+      "official_url": "https://luma.com/g37wu9ar",
+      "price_note": "Free; RSVP requires approval",
+      "radar": false,
+      "source_name": "DWeb on Luma",
+      "starts_at": "2026-12-15T18:30:00-08:00",
+      "tags": [
+        "decentralized web",
+        "digital preservation",
+        "hacker culture",
+        "community"
+      ],
+      "title": "DWeb Weaving & Tooling, December 2026",
+      "why": "A community-practice night around decentralized web tools, grassroots archives, local-first technology, resilience, and mutualism."
+    },
+    {
+      "all_day": false,
+      "city": "San Francisco",
+      "ends_at": "2026-12-16T20:00:00-08:00",
+      "id": "evt_5a6fd0c4a4c6cb23",
+      "last_verified_at": "2026-12-14T14:08:46Z",
+      "neighborhood": "Mission",
+      "official_url": "https://luma.com/oxzrawlf",
+      "price_note": "Pay what you want; $25 suggested",
+      "radar": false,
+      "source_name": "Gray Area on Luma",
+      "starts_at": "2026-12-16T18:00:00-08:00",
+      "tags": [
+        "creative technology",
+        "media art",
+        "lightning talks",
+        "community"
+      ],
+      "title": "Patch Bay — Lightning Talks",
+      "why": "A Gray Area room for short demos, works in progress, feedback, and cross-pollination among media artists and creative technologists."
+    },
+    {
+      "all_day": false,
+      "city": "Berkeley",
+      "ends_at": "2026-12-19T16:00:00-08:00",
+      "id": "evt_d1f8e95d1ace5334",
+      "last_verified_at": "2026-12-14T14:08:46Z",
+      "neighborhood": null,
+      "official_url": "https://berkeleypaths.org/upcoming-events/2027/1/1/murals-history-poetry-walk",
+      "price_note": null,
+      "radar": false,
+      "source_name": "Berkeley Path Wanderers",
+      "starts_at": "2026-12-19T14:00:00-08:00",
+      "tags": [
+        "walking tour",
+        "local history",
+        "public art",
+        "architecture"
+      ],
+      "title": "Murals, History and Poetry Walk",
+      "why": "A flat, two-mile guided walk through murals, sidewalk poetry, historic buildings, and the Berkeley Historical Society and Museum."
+    },
+    {
+      "all_day": false,
+      "city": "Oakland",
+      "ends_at": "2026-12-19T20:30:00-08:00",
+      "id": "evt_eba517c9fd88def9",
+      "last_verified_at": "2026-12-14T14:08:46Z",
+      "neighborhood": null,
+      "official_url": "https://dresherensemble.org/event/animals-9-11-christmas-an-unlikely-yuletide-miracle/",
+      "price_note": null,
+      "radar": false,
+      "source_name": "Dresher Ensemble Studio",
+      "starts_at": "2026-12-19T19:30:00-08:00",
+      "tags": [
+        "performance art",
+        "experimental music",
+        "theater",
+        "Oakland"
+      ],
+      "title": "Animal’s 9/11 Christmas: An Unlikely Yuletide Miracle",
+      "why": "A resident artist’s strange music-theater reclaiming a lost 1992 video, AIDS-era work, flute, memory, and a very unseasonal reckoning."
+    },
+    {
+      "all_day": false,
+      "city": "San Francisco",
+      "ends_at": "2026-12-20T14:00:00-08:00",
+      "id": "evt_9ed73e6ba60df802",
+      "last_verified_at": "2026-12-14T14:08:46Z",
+      "neighborhood": null,
+      "official_url": "https://luma.com/757om85p",
+      "price_note": "Pay what you want; $10 suggested; bring quarters",
+      "radar": false,
+      "source_name": "Gray Area on Luma",
+      "starts_at": "2026-12-20T12:00:00-08:00",
+      "tags": [
+        "cybernetics",
+        "media archaeology",
+        "interactive art",
+        "book club"
+      ],
+      "title": "Cybersentics Book Club: Love Testers + Musée Mécanique Tour",
+      "why": "Gray Area’s cybernetics book club gets hands-on with love-tester machines, dating-algorithm history, and arcade-media archaeology."
+    },
+    {
+      "all_day": false,
+      "city": "Oakland",
+      "ends_at": "2027-01-02T12:30:00-08:00",
+      "id": "evt_363a2f3a38c56026",
+      "last_verified_at": "2026-12-14T14:08:46Z",
+      "neighborhood": "Jack London Square",
+      "official_url": "https://jacklondonoakland.org/do/jack-londons-footsteps-tour-1",
+      "price_note": "Free; registration required",
+      "radar": true,
+      "source_name": "Jack London Improvement District",
+      "starts_at": "2027-01-02T11:00:00-08:00",
+      "tags": [
+        "walking tour",
+        "local history",
+        "waterfront",
+        "architecture"
+      ],
+      "title": "Jack London's Footsteps Tour",
+      "why": "A flat, story-rich Oakland waterfront walk through Jack London Square, the Produce District, railroads, port history, and city evolution."
+    },
+    {
+      "all_day": false,
+      "city": "Alameda",
+      "ends_at": "2027-01-09T15:30:00-08:00",
+      "id": "evt_9339a764a09f22fb",
+      "last_verified_at": "2026-12-14T14:08:46Z",
+      "neighborhood": null,
+      "official_url": "https://californiahistoricalradio.com/event/the-birth-of-the-san-francisco-sound-with-eric-dentler/",
+      "price_note": "Free for members; $10 non-member",
+      "radar": true,
+      "source_name": "California Historical Radio Society",
+      "starts_at": "2027-01-09T13:30:00-08:00",
+      "tags": [
+        "music history",
+        "radio history",
+        "local history",
+        "talk"
+      ],
+      "title": "The Birth of the San Francisco Sound with Eric Dentler",
+      "why": "A meet-and-greet, talk, and Q&A tracing Ralph Gleason, Peninsula venues, radio, and the Bay’s pre-Summer-of-Love music ecosystem."
+    },
+    {
+      "all_day": false,
+      "city": "San Francisco",
+      "ends_at": null,
+      "id": "evt_af015a73f4f73a69",
+      "last_verified_at": "2026-12-14T14:08:46Z",
+      "neighborhood": "Mission",
+      "official_url": "https://grayarea.org/event/immersion-malka-spigel-and-colin-newman/",
+      "price_note": "$23.60 early bird; $35.40 general",
+      "radar": true,
+      "source_name": "Gray Area / Recombinant Media Labs",
+      "starts_at": "2027-01-14T19:30:00-08:00",
+      "tags": [
+        "experimental electronic",
+        "spatial cinema",
+        "art tech",
+        "live music"
+      ],
+      "title": "Immersion",
+      "why": "Malka Spigel and Colin Newman bring their decades-long experimental-electronic collaboration to a Gray Area night co-presented with Recombinant Media Labs."
+    },
+    {
+      "all_day": false,
+      "city": "San Francisco",
+      "ends_at": null,
+      "id": "evt_7363d1fc756aa0f2",
+      "last_verified_at": "2026-12-14T14:08:46Z",
+      "neighborhood": "Mission",
+      "official_url": "https://grayarea.org/event/negativland-sue-c-significantly-less-deceptive/",
+      "price_note": null,
+      "radar": true,
+      "source_name": "Gray Area",
+      "starts_at": "2027-01-23T19:00:00-08:00",
+      "tags": [
+        "culture jamming",
+        "media archaeology",
+        "live cinema",
+        "experimental sound"
+      ],
+      "title": "Negativland + SUE-C: Significantly Less Deceptive",
+      "why": "A live sound-collage and handmade-cinema attack on the media systems that shape perception, with Laetitia Sonami opening."
+    }
+  ],
+  "generated_at": "2026-12-14T14:12:37Z",
+  "schema_version": 1,
+  "timezone": "America/Los_Angeles"
+}
