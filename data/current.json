@@ -2,95 +2,74 @@
   "events": [
     {
       "all_day": false,
-      "city": "Berkeley",
-      "ends_at": "2026-12-15T19:30:00-08:00",
-      "id": "evt_3d585d27602c2423",
-      "last_verified_at": "2026-12-14T14:08:46Z",
-      "neighborhood": "Downtown Berkeley",
-      "official_url": "https://bikeeastbay.org/event/car-free-happy-hour-dec-2026/",
-      "price_note": null,
-      "radar": false,
-      "source_name": "Bike East Bay",
-      "starts_at": "2026-12-15T17:30:00-08:00",
-      "tags": [
-        "community",
-        "bike culture",
-        "public transit",
-        "social"
-      ],
-      "title": "Car Free Happy Hour",
-      "why": "A deliberately sociable, all-welcome East Bay gathering for people who like bikes, buses, trains, and better city streets."
-    },
-    {
-      "all_day": false,
       "city": "San Francisco",
       "ends_at": "2026-12-15T20:30:00-08:00",
       "id": "evt_1009f071575cd99e",
-      "last_verified_at": "2026-12-14T14:08:46Z",
+      "last_verified_at": "2026-12-15T14:06:00Z",
       "neighborhood": null,
       "official_url": "https://luma.com/g37wu9ar",
-      "price_note": "Free; RSVP requires approval",
+      "price_note": "Registration approval required; exact address provided after approval.",
       "radar": false,
-      "source_name": "DWeb on Luma",
+      "source_name": "DWeb",
       "starts_at": "2026-12-15T18:30:00-08:00",
       "tags": [
         "decentralized web",
-        "digital preservation",
-        "hacker culture",
+        "grassroots archiving",
+        "local-first",
         "community"
       ],
       "title": "DWeb Weaving & Tooling, December 2026",
-      "why": "A community-practice night around decentralized web tools, grassroots archives, local-first technology, resilience, and mutualism."
+      "why": "A low-key open-web room for decentralized tools, grassroots archiving, local-first software and mutualism—one of the clearest anti-platform community gatherings on the calendar."
     },
     {
       "all_day": false,
       "city": "San Francisco",
       "ends_at": "2026-12-16T20:00:00-08:00",
-      "id": "evt_5a6fd0c4a4c6cb23",
-      "last_verified_at": "2026-12-14T14:08:46Z",
-      "neighborhood": "Mission",
-      "official_url": "https://luma.com/oxzrawlf",
-      "price_note": "Pay what you want; $25 suggested",
+      "id": "evt_cf3243920e5f134e",
+      "last_verified_at": "2026-12-15T14:06:00Z",
+      "neighborhood": "Mission District",
+      "official_url": "https://grayarea.org/event/patch-bay-lightning-talk/",
+      "price_note": "Pay what you want; $25 suggested; NOTAFLOF.",
       "radar": false,
-      "source_name": "Gray Area on Luma",
+      "source_name": "Gray Area",
       "starts_at": "2026-12-16T18:00:00-08:00",
       "tags": [
-        "creative technology",
         "media art",
+        "creative technology",
         "lightning talks",
         "community"
       ],
-      "title": "Patch Bay — Lightning Talks",
-      "why": "A Gray Area room for short demos, works in progress, feedback, and cross-pollination among media artists and creative technologists."
+      "title": "Patch Bay — [Lightning Talks] OPEN CALL",
+      "why": "A working-room evening for artists and creative technologists to surface experiments, demos and multimedia oddities, with a sliding-scale door and actual peer feedback."
     },
     {
       "all_day": false,
-      "city": "Berkeley",
-      "ends_at": "2026-12-19T16:00:00-08:00",
-      "id": "evt_d1f8e95d1ace5334",
-      "last_verified_at": "2026-12-14T14:08:46Z",
-      "neighborhood": null,
-      "official_url": "https://berkeleypaths.org/upcoming-events/2027/1/1/murals-history-poetry-walk",
-      "price_note": null,
+      "city": "San Francisco",
+      "ends_at": "2026-12-18T22:30:00-08:00",
+      "id": "evt_6e280181290955d1",
+      "last_verified_at": "2026-12-15T14:06:00Z",
+      "neighborhood": "Mission District",
+      "official_url": "https://www.thelab.org/projects/2026/12/18/whitney-johnson-lia-kohl-macie-stewart-marguerite-brown",
+      "price_note": "$23; free or discounted for members.",
       "radar": false,
-      "source_name": "Berkeley Path Wanderers",
-      "starts_at": "2026-12-19T14:00:00-08:00",
+      "source_name": "The Lab",
+      "starts_at": "2026-12-18T20:30:00-08:00",
       "tags": [
-        "walking tour",
-        "local history",
-        "public art",
-        "architecture"
+        "experimental music",
+        "improvisation",
+        "tape effects",
+        "sound art"
       ],
-      "title": "Murals, History and Poetry Walk",
-      "why": "A flat, two-mile guided walk through murals, sidewalk poetry, historic buildings, and the Berkeley Historical Society and Museum."
+      "title": "Whitney Johnson, Lia Kohl, Macie Stewart + Marguerite Brown",
+      "why": "A rare chance to hear an improvising trio use strings, voice and manual tape effects alongside an electric-guitar and tuning-fork solo that treats the instrument like a celestial body."
     },
     {
       "all_day": false,
       "city": "Oakland",
       "ends_at": "2026-12-19T20:30:00-08:00",
       "id": "evt_eba517c9fd88def9",
-      "last_verified_at": "2026-12-14T14:08:46Z",
-      "neighborhood": null,
+      "last_verified_at": "2026-12-15T14:06:00Z",
+      "neighborhood": "West Oakland",
       "official_url": "https://dresherensemble.org/event/animals-9-11-christmas-an-unlikely-yuletide-miracle/",
       "price_note": null,
       "radar": false,
@@ -99,103 +78,82 @@
       "tags": [
         "performance art",
         "experimental music",
-        "theater",
+        "archival video",
         "Oakland"
       ],
       "title": "Animal’s 9/11 Christmas: An Unlikely Yuletide Miracle",
-      "why": "A resident artist’s strange music-theater reclaiming a lost 1992 video, AIDS-era work, flute, memory, and a very unseasonal reckoning."
+      "why": "A one-night Oakland performance mixing flute, archival video, AIDS-era material and industrial-strength howling into a strange, personal holiday reckoning."
     },
     {
       "all_day": false,
       "city": "San Francisco",
       "ends_at": "2026-12-20T14:00:00-08:00",
-      "id": "evt_9ed73e6ba60df802",
-      "last_verified_at": "2026-12-14T14:08:46Z",
-      "neighborhood": null,
-      "official_url": "https://luma.com/757om85p",
-      "price_note": "Pay what you want; $10 suggested; bring quarters",
+      "id": "evt_d85f30dced8fb397",
+      "last_verified_at": "2026-12-15T14:06:00Z",
+      "neighborhood": "Fisherman's Wharf",
+      "official_url": "https://grayarea.org/event/cybersentics-book-club-dec-2026/",
+      "price_note": "Pay what you want; $10 suggested; museum admission is free; bring quarters for machines.",
       "radar": false,
-      "source_name": "Gray Area on Luma",
+      "source_name": "Gray Area / Cybersentics Book Club",
       "starts_at": "2026-12-20T12:00:00-08:00",
       "tags": [
         "cybernetics",
         "media archaeology",
-        "interactive art",
-        "book club"
+        "book club",
+        "interactive"
       ],
       "title": "Cybersentics Book Club: Love Testers + Musée Mécanique Tour",
-      "why": "Gray Area’s cybernetics book club gets hands-on with love-tester machines, dating-algorithm history, and arcade-media archaeology."
+      "why": "The month's dead-on Deliria2 room: a book-club discussion of early love-testing machines followed by hands-on encounters with their arcade descendants."
+    },
+    {
+      "all_day": false,
+      "city": "Oakland",
+      "ends_at": null,
+      "id": "evt_e2dd78d2cf8ebdc2",
+      "last_verified_at": "2026-12-15T14:06:00Z",
+      "neighborhood": null,
+      "official_url": "https://www.sfcinematheque.org/screening/reflections-frames/",
+      "price_note": "$15 general / $13.50 members; tickets coming soon.",
+      "radar": false,
+      "source_name": "San Francisco Cinematheque",
+      "starts_at": "2026-12-20T19:00:00-08:00",
+      "tags": [
+        "experimental film",
+        "16mm",
+        "Super 8",
+        "artist in person"
+      ],
+      "title": "Reflections & Frames",
+      "why": "Artists in person, 16mm and Super-8, flicker structure, plant-made images and a cognitive-science slant—Oakland experimental film at its friendly, materially strange best."
     },
     {
       "all_day": false,
       "city": "Oakland",
       "ends_at": "2027-01-02T12:30:00-08:00",
       "id": "evt_363a2f3a38c56026",
-      "last_verified_at": "2026-12-14T14:08:46Z",
+      "last_verified_at": "2026-12-15T14:06:00Z",
       "neighborhood": "Jack London Square",
       "official_url": "https://jacklondonoakland.org/do/jack-londons-footsteps-tour-1",
-      "price_note": "Free; registration required",
+      "price_note": "Free; registration required and space is limited.",
       "radar": true,
       "source_name": "Jack London Improvement District",
       "starts_at": "2027-01-02T11:00:00-08:00",
       "tags": [
-        "walking tour",
-        "local history",
+        "history walk",
+        "Oakland history",
         "waterfront",
-        "architecture"
+        "public history"
       ],
       "title": "Jack London's Footsteps Tour",
-      "why": "A flat, story-rich Oakland waterfront walk through Jack London Square, the Produce District, railroads, port history, and city evolution."
-    },
-    {
-      "all_day": false,
-      "city": "Alameda",
-      "ends_at": "2027-01-09T15:30:00-08:00",
-      "id": "evt_9339a764a09f22fb",
-      "last_verified_at": "2026-12-14T14:08:46Z",
-      "neighborhood": null,
-      "official_url": "https://californiahistoricalradio.com/event/the-birth-of-the-san-francisco-sound-with-eric-dentler/",
-      "price_note": "Free for members; $10 non-member",
-      "radar": true,
-      "source_name": "California Historical Radio Society",
-      "starts_at": "2027-01-09T13:30:00-08:00",
-      "tags": [
-        "music history",
-        "radio history",
-        "local history",
-        "talk"
-      ],
-      "title": "The Birth of the San Francisco Sound with Eric Dentler",
-      "why": "A meet-and-greet, talk, and Q&A tracing Ralph Gleason, Peninsula venues, radio, and the Bay’s pre-Summer-of-Love music ecosystem."
-    },
-    {
-      "all_day": false,
-      "city": "San Francisco",
-      "ends_at": null,
-      "id": "evt_af015a73f4f73a69",
-      "last_verified_at": "2026-12-14T14:08:46Z",
-      "neighborhood": "Mission",
-      "official_url": "https://grayarea.org/event/immersion-malka-spigel-and-colin-newman/",
-      "price_note": "$23.60 early bird; $35.40 general",
-      "radar": true,
-      "source_name": "Gray Area / Recombinant Media Labs",
-      "starts_at": "2027-01-14T19:30:00-08:00",
-      "tags": [
-        "experimental electronic",
-        "spatial cinema",
-        "art tech",
-        "live music"
-      ],
-      "title": "Immersion",
-      "why": "Malka Spigel and Colin Newman bring their decades-long experimental-electronic collaboration to a Gray Area night co-presented with Recombinant Media Labs."
+      "why": "A free, easy-paced guided walk through the waterfront's rail, port, produce-district and Jack London stories—an unusually direct hit for historic Oakland and city texture."
     },
     {
       "all_day": false,
       "city": "San Francisco",
       "ends_at": null,
       "id": "evt_7363d1fc756aa0f2",
-      "last_verified_at": "2026-12-14T14:08:46Z",
-      "neighborhood": "Mission",
+      "last_verified_at": "2026-12-15T14:06:00Z",
+      "neighborhood": "Mission District",
       "official_url": "https://grayarea.org/event/negativland-sue-c-significantly-less-deceptive/",
       "price_note": null,
       "radar": true,
@@ -203,15 +161,15 @@
       "starts_at": "2027-01-23T19:00:00-08:00",
       "tags": [
         "culture jamming",
-        "media archaeology",
         "live cinema",
-        "experimental sound"
+        "media archaeology",
+        "sound art"
       ],
       "title": "Negativland + SUE-C: Significantly Less Deceptive",
-      "why": "A live sound-collage and handmade-cinema attack on the media systems that shape perception, with Laetitia Sonami opening."
+      "why": "The real thing: Bay Area culture jammers with handmade live cinema investigating the way media and technology curate belief, plus sensor-instrument pioneer Laetitia Sonami."
     }
   ],
-  "generated_at": "2026-12-14T14:12:37Z",
+  "generated_at": "2026-12-15T14:07:46Z",
   "schema_version": 1,
   "timezone": "America/Los_Angeles"
 }
