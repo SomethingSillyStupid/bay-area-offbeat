@@ -1,0 +1,217 @@
+{
+  "events": [
+    {
+      "all_day": false,
+      "city": "Hayward",
+      "ends_at": "2026-12-16T21:00:00-08:00",
+      "id": "evt_93220e4bdcbc7d83",
+      "last_verified_at": "2026-12-16T14:07:06Z",
+      "neighborhood": null,
+      "official_url": "https://www.bikehayward.org/rides",
+      "price_note": null,
+      "radar": false,
+      "source_name": "Bike Hayward",
+      "starts_at": "2026-12-16T18:30:00-08:00",
+      "tags": [
+        "community ride",
+        "social cycling",
+        "night ride",
+        "East Bay"
+      ],
+      "title": "Wayward in Hayward Social Ride",
+      "why": "A current organizer-confirmed no-drop night ride for all abilities, with a light-up-the-bike route through Hayward and a social pizza finish."
+    },
+    {
+      "all_day": false,
+      "city": "San Francisco",
+      "ends_at": "2026-12-18T22:30:00-08:00",
+      "id": "evt_6e280181290955d1",
+      "last_verified_at": "2026-12-16T14:07:06Z",
+      "neighborhood": null,
+      "official_url": "https://www.thelab.org/projects/2026/12/18/whitney-johnson-lia-kohl-macie-stewart-marguerite-brown",
+      "price_note": "$23; free or discounted for members",
+      "radar": false,
+      "source_name": "The Lab",
+      "starts_at": "2026-12-18T20:30:00-08:00",
+      "tags": [
+        "experimental music",
+        "tape processing",
+        "improvisation",
+        "live electronics"
+      ],
+      "title": "Whitney Johnson, Lia Kohl, Macie Stewart + Marguerite Brown",
+      "why": "A live set built from strings, voices, manual tape effects, planetary tuning forks, hardware, and unorthodox guitar techniques—an adventurous Friday listening room."
+    },
+    {
+      "all_day": false,
+      "city": "Oakland",
+      "ends_at": "2026-12-19T20:30:00-08:00",
+      "id": "evt_eba517c9fd88def9",
+      "last_verified_at": "2026-12-16T14:07:06Z",
+      "neighborhood": null,
+      "official_url": "https://dresherensemble.org/event/animals-9-11-christmas-an-unlikely-yuletide-miracle/",
+      "price_note": "Tickets required; price not listed on organizer page",
+      "radar": false,
+      "source_name": "Dresher Ensemble Studio",
+      "starts_at": "2026-12-19T19:30:00-08:00",
+      "tags": [
+        "performance art",
+        "experimental music",
+        "independent arts",
+        "Oakland"
+      ],
+      "title": "Animal’s 9/11 Christmas: An Unlikely Yuletide Miracle",
+      "why": "A one-night Oakland performance work that revives a lost 1992 video through flute, music, ritual, and industrial-strength howling."
+    },
+    {
+      "all_day": false,
+      "city": "San Francisco",
+      "ends_at": "2026-12-20T14:00:00-08:00",
+      "id": "evt_9ed73e6ba60df802",
+      "last_verified_at": "2026-12-16T14:07:06Z",
+      "neighborhood": null,
+      "official_url": "https://luma.com/757om85p",
+      "price_note": "Suggested donation $10; pay what you want; bring quarters",
+      "radar": false,
+      "source_name": "Gray Area / Cybersentics",
+      "starts_at": "2026-12-20T12:00:00-08:00",
+      "tags": [
+        "cybernetics",
+        "media archaeology",
+        "participatory",
+        "book club"
+      ],
+      "title": "Cybersentics Book Club: Love Testers + Musée Mécanique Tour",
+      "why": "The cleanest Deliria2-adjacent pick: a cybernetics-minded reading discussion followed by hands-on testing of century-old love machines at a museum of analog amusements."
+    },
+    {
+      "all_day": false,
+      "city": "Oakland",
+      "ends_at": null,
+      "id": "evt_e2dd78d2cf8ebdc2",
+      "last_verified_at": "2026-12-16T14:07:06Z",
+      "neighborhood": null,
+      "official_url": "https://www.sfcinematheque.org/screening/reflections-frames/",
+      "price_note": "$15 general / $13.50 members; tickets coming soon",
+      "radar": false,
+      "source_name": "San Francisco Cinematheque",
+      "starts_at": "2026-12-20T19:00:00-08:00",
+      "tags": [
+        "experimental film",
+        "16mm",
+        "artist in person",
+        "Oakland"
+      ],
+      "title": "Reflections & Frames",
+      "why": "A rare Oakland 16mm and digital program with the filmmakers in person: frame-by-frame, hand-processed experiments where photography, cinema, plants, and perception meet."
+    },
+    {
+      "all_day": false,
+      "city": "Oakland",
+      "ends_at": "2027-01-02T12:30:00-08:00",
+      "id": "evt_5ed7987467484aac",
+      "last_verified_at": "2026-12-16T14:07:06Z",
+      "neighborhood": "Jack London Square",
+      "official_url": "https://jacklondonoakland.org/do/jack-londons-footsteps-tour-1",
+      "price_note": "Free; registration required; space limited",
+      "radar": true,
+      "source_name": "Jack London Improvement District",
+      "starts_at": "2027-01-02T11:00:00-08:00",
+      "tags": [
+        "local history",
+        "walking tour",
+        "waterfront",
+        "Oakland"
+      ],
+      "title": "Jack London’s Footsteps Tour",
+      "why": "A flat, easy local-history walk through the waterfront and Produce District, led by a guide who makes the railroads, port, and London’s Oakland legible in place."
+    },
+    {
+      "all_day": false,
+      "city": "Berkeley",
+      "ends_at": "2027-01-09T12:00:00-08:00",
+      "id": "evt_5b26ea52a1a76f4a",
+      "last_verified_at": "2026-12-16T14:07:06Z",
+      "neighborhood": "Northbrae",
+      "official_url": "https://berkeleypaths.org/upcoming-events/2027/1/9/solano-northbrae-walk",
+      "price_note": null,
+      "radar": true,
+      "source_name": "Berkeley Path Wanderers Association",
+      "starts_at": "2027-01-09T10:00:00-08:00",
+      "tags": [
+        "architecture",
+        "walking tour",
+        "Berkeley",
+        "public paths"
+      ],
+      "title": "Solano Northbrae Walk",
+      "why": "A small-scale two-mile architecture-and-paths walk through early-20th-century Northbrae, rock parks, Marin Circle, and varied street trees."
+    },
+    {
+      "all_day": false,
+      "city": "Alameda",
+      "ends_at": "2027-01-09T15:30:00-08:00",
+      "id": "evt_9339a764a09f22fb",
+      "last_verified_at": "2026-12-16T14:07:06Z",
+      "neighborhood": null,
+      "official_url": "https://californiahistoricalradio.com/event/the-birth-of-the-san-francisco-sound-with-eric-dentler/",
+      "price_note": "Free-$10",
+      "radar": true,
+      "source_name": "California Historical Radio Society",
+      "starts_at": "2027-01-09T13:30:00-08:00",
+      "tags": [
+        "media history",
+        "music history",
+        "radio history",
+        "Alameda"
+      ],
+      "title": "The Birth of the San Francisco Sound with Eric Dentler",
+      "why": "An East Bay media-history afternoon connecting radio, Ralph Gleason, Peninsula dance halls, and the pre-Summer-of-Love roots of the San Francisco Sound."
+    },
+    {
+      "all_day": false,
+      "city": "San Francisco",
+      "ends_at": null,
+      "id": "evt_931a792c5b3fb841",
+      "last_verified_at": "2026-12-16T14:07:06Z",
+      "neighborhood": null,
+      "official_url": "https://grayarea.org/event/recombinant-media-labs-presents-immersion-malka-spigel-and-colin-newman/",
+      "price_note": null,
+      "radar": true,
+      "source_name": "Gray Area / Recombinant Media Labs",
+      "starts_at": "2027-01-14T19:30:00-08:00",
+      "tags": [
+        "experimental sound",
+        "audiovisual",
+        "art and technology",
+        "RML"
+      ],
+      "title": "Recombinant Media Labs Presents Immersion: Malka Spigel and Colin Newman",
+      "why": "A direct RML and Gray Area line: Wire and Minimal Compact figures perform as Immersion in a seated, all-ages art-and-technology setting."
+    },
+    {
+      "all_day": false,
+      "city": "San Francisco",
+      "ends_at": null,
+      "id": "evt_d3cfafb78942d7ee",
+      "last_verified_at": "2026-12-16T14:07:06Z",
+      "neighborhood": null,
+      "official_url": "https://grayarea.org/event/negativland-sue-c-significantly-less-deceptive/",
+      "price_note": null,
+      "radar": true,
+      "source_name": "Gray Area",
+      "starts_at": "2027-01-23T19:30:00-08:00",
+      "tags": [
+        "culture jamming",
+        "live audiovisual",
+        "experimental sound",
+        "media archaeology"
+      ],
+      "title": "Negativland + SUE-C: Significantly Less Deceptive",
+      "why": "The strongest radar match: culture-jamming sound collage and handmade real-time live cinema, with Laetitia Sonami opening."
+    }
+  ],
+  "generated_at": "2026-12-16T14:08:55Z",
+  "schema_version": 1,
+  "timezone": "America/Los_Angeles"
+}
