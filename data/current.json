@@ -2,220 +2,136 @@
   "events": [
     {
       "all_day": false,
-      "city": "Oakland",
-      "ends_at": "2026-12-18T21:00:00-08:00",
-      "id": "evt_260273669efc9fd1",
-      "last_verified_at": "2026-12-18T14:07:41+00:00",
+      "city": "San Francisco",
+      "ends_at": "2026-12-19T17:00:00-08:00",
+      "id": "evt_64dd087c79506fd9",
+      "last_verified_at": "2026-12-19T14:07:45Z",
       "neighborhood": null,
-      "official_url": "https://themade.org/en/event/lavender-town-queer-game-dev-meetup-1993178527631/",
-      "price_note": "Free; donations appreciated",
-      "radar": false,
-      "source_name": "Museum of Art and Digital Entertainment",
-      "starts_at": "2026-12-18T18:00:00-08:00",
-      "tags": [
-        "game culture",
-        "queer community",
-        "digital art",
-        "maker social"
-      ],
-      "title": "Lavender Town - Queer Game Dev Meetup",
-      "why": "A free, queer-led game-dev social at Oakland's game-preservation museum: a direct fit for playful digital culture and a genuinely local maker crowd."
-    },
-    {
-      "all_day": false,
-      "city": "Oakland",
-      "ends_at": "2026-12-19T20:30:00-08:00",
-      "id": "evt_120e77896abea46c",
-      "last_verified_at": "2026-12-18T14:07:41+00:00",
-      "neighborhood": null,
-      "official_url": "https://dresherensemble.org/event/animals-9-11-christmas-an-unlikely-yuletide-miracle/",
+      "official_url": "https://www.tiat.place/exhibitions/contemplative-systems",
       "price_note": null,
       "radar": false,
-      "source_name": "Dresher Ensemble Studio",
-      "starts_at": "2026-12-19T19:30:00-08:00",
+      "source_name": "TIAT",
+      "starts_at": "2026-12-19T12:00:00-08:00",
       "tags": [
-        "experimental performance",
-        "live music",
-        "archival video",
-        "Oakland"
+        "art-tech",
+        "generative-art",
+        "machine-vision",
+        "perception"
       ],
-      "title": "Animal's 9/11 Christmas: An Unlikely Yuletide Miracle",
-      "why": "A one-night hybrid of archival video, flute, performance art, and hard-earned reclamation at an Oakland experimental-performance room."
+      "title": "Live Painting with Scott Snibbe",
+      "why": "An unusually live generative-art visit: Snibbe paints amid a show pairing computational geometry, machine vision, light, and perception."
     },
     {
       "all_day": false,
       "city": "Oakland",
       "ends_at": "2026-12-19T16:00:00-08:00",
-      "id": "evt_2d2ca93dc22bac15",
-      "last_verified_at": "2026-12-18T14:07:41+00:00",
+      "id": "evt_74b54eaf94ce9f19",
+      "last_verified_at": "2026-12-19T14:07:45Z",
       "neighborhood": null,
-      "official_url": "https://themade.org/en/event/mario-64-christmas-rom-hacking-evt-3oklxin2qfyubgs/",
-      "price_note": "Bring a Windows laptop; mouse preferred",
+      "official_url": "https://themade.org/en/event/mario-64-christmas-rom-hacking-evt-3oklxin2qfyubgs",
+      "price_note": null,
       "radar": false,
       "source_name": "Museum of Art and Digital Entertainment",
       "starts_at": "2026-12-19T13:00:00-08:00",
       "tags": [
-        "game hacking",
-        "media archaeology",
-        "workshop",
-        "hands-on"
+        "game-hacking",
+        "media-archaeology",
+        "participatory",
+        "DIY"
       ],
-      "title": "MARIO 64 Christmas Rom-Hacking",
-      "why": "Hands-on obsolete-futures fun: make and import your own holiday Mario 64 level, with no coding required, alongside Oakland game-makers."
+      "title": "Mario 64 Christmas ROM-Hacking",
+      "why": "A hands-on no-code dive into level design and playable Mario 64 ROMs at Oakland's game-preservation museum."
     },
     {
       "all_day": false,
       "city": "San Francisco",
       "ends_at": "2026-12-20T14:00:00-08:00",
       "id": "evt_9ed73e6ba60df802",
-      "last_verified_at": "2026-12-18T14:07:41+00:00",
+      "last_verified_at": "2026-12-19T14:07:45Z",
       "neighborhood": null,
       "official_url": "https://luma.com/757om85p",
-      "price_note": "Pay what you want; suggested $10; bring quarters",
+      "price_note": "Suggested donation $10; pay what you want; museum admission free",
       "radar": false,
-      "source_name": "Gray Area / Cybersentics",
+      "source_name": "Gray Area",
       "starts_at": "2026-12-20T12:00:00-08:00",
       "tags": [
         "cybernetics",
-        "media archaeology",
-        "book club",
-        "interactive museum"
+        "media-archaeology",
+        "book-club",
+        "participatory"
       ],
       "title": "Cybersentics Book Club: Love Testers + Musée Mécanique Tour",
-      "why": "The clearest Deliria2-style pick: cybernetics-adjacent media archaeology and a social discussion of love-testing machines in a working arcade museum."
+      "why": "A Gray Area discussion of early attraction meters and dating algorithms, followed by hands-on trials in an arcade museum."
+    },
+    {
+      "all_day": false,
+      "city": "Oakland",
+      "ends_at": "2026-12-20T22:00:00-08:00",
+      "id": "evt_6a1d4f70f7951ac8",
+      "last_verified_at": "2026-12-19T14:07:45Z",
+      "neighborhood": null,
+      "official_url": "https://www.tickettailor.com/events/shapeshifterscinema/2587905",
+      "price_note": "$15 general; $13.50 Cinematheque or Shapeshifters members",
+      "radar": false,
+      "source_name": "Shapeshifters Cinema",
+      "starts_at": "2026-12-20T19:00:00-08:00",
+      "tags": [
+        "experimental-film",
+        "16mm",
+        "artist-run",
+        "moving-image"
+      ],
+      "title": "Reflections & Frames: Films by Pip Chodorov and Wei Gao",
+      "why": "Two traveling filmmakers move between 16 mm, Super 8, digital video, photography, and plant collaboration in an intimate Oakland room."
     },
     {
       "all_day": false,
       "city": "El Cerrito",
       "ends_at": "2026-12-22T21:45:00-08:00",
       "id": "evt_7fa1a752ac1206ea",
-      "last_verified_at": "2026-12-18T14:07:41+00:00",
+      "last_verified_at": "2026-12-19T14:07:45Z",
       "neighborhood": null,
       "official_url": "https://bikeeastbay.org/event/bike-burgers-brews/2026-12-22/",
-      "price_note": "No-drop; all rider levels welcome; 15–25 mi",
-      "radar": false,
-      "source_name": "Bikes Burgers Brews / Bike East Bay calendar",
-      "starts_at": "2026-12-22T17:45:00-08:00",
-      "tags": [
-        "community ride",
-        "social cycling",
-        "East Bay",
-        "outdoors"
-      ],
-      "title": "Bikes Burgers Brews",
-      "why": "An all-levels, no-drop East Bay social ride carries the Bike Party impulse into a lower-key Tuesday gathering built for company rather than sport."
-    },
-    {
-      "all_day": false,
-      "city": "Oakland",
-      "ends_at": "2026-12-27T19:00:00-08:00",
-      "id": "evt_7e4015ec6fc5f844",
-      "last_verified_at": "2026-12-18T14:07:41+00:00",
-      "neighborhood": null,
-      "official_url": "https://themade.org/en/event/event-tinker-nights-the-made-2026-12-27/",
       "price_note": null,
       "radar": false,
-      "source_name": "Museum of Art and Digital Entertainment",
-      "starts_at": "2026-12-27T17:00:00-08:00",
+      "source_name": "Bike East Bay Group Rides Calendar",
+      "starts_at": "2026-12-22T17:45:00-08:00",
       "tags": [
-        "electronics",
-        "repair culture",
-        "game preservation",
-        "hands-on"
+        "bike-ride",
+        "community",
+        "night-ride",
+        "social"
       ],
-      "title": "Tinker Nights @ The MADE",
-      "why": "A Sunday old-tech open lab built around CRTs, consoles, and hands-on electronics—more repair bench than consumption trap."
-    },
-    {
-      "all_day": false,
-      "city": "San Francisco",
-      "ends_at": "2026-12-30T20:00:00-08:00",
-      "id": "evt_e7e8b738a734ac99",
-      "last_verified_at": "2026-12-18T14:07:41+00:00",
-      "neighborhood": null,
-      "official_url": "https://luma.com/vu22qq97",
-      "price_note": "Registration requires host approval",
-      "radar": true,
-      "source_name": "Gray Area / Eterna.xx",
-      "starts_at": "2026-12-30T18:00:00-08:00",
-      "tags": [
-        "critical technology",
-        "speculative fiction",
-        "book club",
-        "art and technology"
-      ],
-      "title": "Book Club | The Technological Condition · Empire",
-      "why": "A theory and speculative-fiction book club on art, technology, and power that asks who gets to transform the world—critical, not startup froth."
+      "title": "Bikes Burgers Brews",
+      "why": "A no-drop, all-rider-level East Bay night ride with a clear social compact: 15-25 miles, no wheelies, no stunting."
     },
     {
       "all_day": false,
       "city": "Oakland",
       "ends_at": "2027-01-02T12:30:00-08:00",
       "id": "evt_363a2f3a38c56026",
-      "last_verified_at": "2026-12-18T14:07:41+00:00",
-      "neighborhood": "Jack London Square",
+      "last_verified_at": "2026-12-19T14:07:45Z",
+      "neighborhood": null,
       "official_url": "https://jacklondonoakland.org/do/jack-londons-footsteps-tour-1",
-      "price_note": "Free; registration required; space limited",
+      "price_note": "Free; registration required; space is limited",
       "radar": true,
       "source_name": "Jack London Improvement District",
       "starts_at": "2027-01-02T11:00:00-08:00",
       "tags": [
-        "local history",
-        "walking tour",
-        "architecture",
-        "Oakland"
+        "local-history",
+        "walking-tour",
+        "waterfront",
+        "free"
       ],
       "title": "Jack London's Footsteps Tour",
-      "why": "A free, limited-capacity guided walk through Oakland waterfront history, freight architecture, and Jack London's actual terrain—not a generic downtown tour."
-    },
-    {
-      "all_day": false,
-      "city": "Alameda",
-      "ends_at": "2027-01-09T15:30:00-08:00",
-      "id": "evt_9339a764a09f22fb",
-      "last_verified_at": "2026-12-18T14:07:41+00:00",
-      "neighborhood": null,
-      "official_url": "https://californiahistoricalradio.com/event/the-birth-of-the-san-francisco-sound-with-eric-dentler/",
-      "price_note": "Free–$10",
-      "radar": true,
-      "source_name": "California Historical Radio Society",
-      "starts_at": "2027-01-09T13:30:00-08:00",
-      "tags": [
-        "media history",
-        "radio culture",
-        "music history",
-        "Alameda"
-      ],
-      "title": "The Birth of the San Francisco Sound with Eric Dentler",
-      "why": "A local-media archaeology session on the radio and youth-culture circuitry behind the San Francisco Sound, with a meet-and-greet and Q&A."
-    },
-    {
-      "all_day": false,
-      "city": "San Francisco",
-      "ends_at": null,
-      "id": "evt_763446cdd9f09cd8",
-      "last_verified_at": "2026-12-18T14:07:41+00:00",
-      "neighborhood": null,
-      "official_url": "https://grayarea.org/event/immersion-malka-spigel-colin-newman/",
-      "price_note": null,
-      "radar": true,
-      "source_name": "Gray Area / Recombinant Media Labs",
-      "starts_at": "2027-01-14T19:30:00-08:00",
-      "tags": [
-        "experimental music",
-        "spatial media",
-        "live audiovisual",
-        "Recombinant Media Labs"
-      ],
-      "title": "RML Presents Immersion: Malka Spigel and Colin Newman",
-      "why": "Direct Deliria-network material: Wire's Colin Newman and Malka Spigel with Naut Humon's RML/Spectrum Navigate in a spatial-media setting."
+      "why": "A historian-led, flat waterfront walk through Oakland's produce district, railroad and port history, and the less-obvious Jack London story."
     },
     {
       "all_day": false,
       "city": "San Francisco",
       "ends_at": null,
       "id": "evt_7363d1fc756aa0f2",
-      "last_verified_at": "2026-12-18T14:07:41+00:00",
+      "last_verified_at": "2026-12-19T14:07:45Z",
       "neighborhood": null,
       "official_url": "https://grayarea.org/event/negativland-sue-c-significantly-less-deceptive/",
       "price_note": null,
@@ -223,16 +139,38 @@
       "source_name": "Gray Area",
       "starts_at": "2027-01-23T19:00:00-08:00",
       "tags": [
-        "culture jamming",
-        "live cinema",
-        "media archaeology",
-        "experimental music"
+        "culture-jamming",
+        "live-cinema",
+        "sound-art",
+        "media-archaeology"
       ],
       "title": "Negativland + SUE-C: Significantly Less Deceptive",
-      "why": "An exact culture-jamming and media-archaeology match: Negativland's found-media sabotage meets SUE-C's handmade real-time live cinema."
+      "why": "The clearest Deliria2-adjacent pick: Negativland's culture-jamming joins SUE-C's handmade live cinema, with Laetitia Sonami opening."
+    },
+    {
+      "all_day": false,
+      "city": "Berkeley",
+      "ends_at": "2027-01-24T15:15:00-08:00",
+      "id": "evt_209726f0f9b66625",
+      "last_verified_at": "2026-12-19T14:07:45Z",
+      "neighborhood": null,
+      "official_url": "https://bampfa.org/event/roundtable-metropolis",
+      "price_note": "Free; tickets at admissions desk beginning at noon",
+      "radar": true,
+      "source_name": "BAMPFA",
+      "starts_at": "2027-01-24T13:00:00-08:00",
+      "tags": [
+        "media-archaeology",
+        "AI",
+        "film",
+        "public-discussion",
+        "free"
+      ],
+      "title": "Roundtable Discussion: Metropolis 1927/2027",
+      "why": "A media-archaeology reality check: six scholars use Metropolis to connect automation anxiety with AI studies, ecology, feminism, Marxism, and racialization."
     }
   ],
-  "generated_at": "2026-12-18T14:09:03Z",
+  "generated_at": "2026-12-19T14:09:12Z",
   "schema_version": 1,
   "timezone": "America/Los_Angeles"
 }

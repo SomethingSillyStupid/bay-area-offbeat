@@ -1,0 +1,176 @@
+{
+  "events": [
+    {
+      "all_day": false,
+      "city": "San Francisco",
+      "ends_at": "2026-12-19T17:00:00-08:00",
+      "id": "evt_64dd087c79506fd9",
+      "last_verified_at": "2026-12-19T14:07:45Z",
+      "neighborhood": null,
+      "official_url": "https://www.tiat.place/exhibitions/contemplative-systems",
+      "price_note": null,
+      "radar": false,
+      "source_name": "TIAT",
+      "starts_at": "2026-12-19T12:00:00-08:00",
+      "tags": [
+        "art-tech",
+        "generative-art",
+        "machine-vision",
+        "perception"
+      ],
+      "title": "Live Painting with Scott Snibbe",
+      "why": "An unusually live generative-art visit: Snibbe paints amid a show pairing computational geometry, machine vision, light, and perception."
+    },
+    {
+      "all_day": false,
+      "city": "Oakland",
+      "ends_at": "2026-12-19T16:00:00-08:00",
+      "id": "evt_74b54eaf94ce9f19",
+      "last_verified_at": "2026-12-19T14:07:45Z",
+      "neighborhood": null,
+      "official_url": "https://themade.org/en/event/mario-64-christmas-rom-hacking-evt-3oklxin2qfyubgs",
+      "price_note": null,
+      "radar": false,
+      "source_name": "Museum of Art and Digital Entertainment",
+      "starts_at": "2026-12-19T13:00:00-08:00",
+      "tags": [
+        "game-hacking",
+        "media-archaeology",
+        "participatory",
+        "DIY"
+      ],
+      "title": "Mario 64 Christmas ROM-Hacking",
+      "why": "A hands-on no-code dive into level design and playable Mario 64 ROMs at Oakland's game-preservation museum."
+    },
+    {
+      "all_day": false,
+      "city": "San Francisco",
+      "ends_at": "2026-12-20T14:00:00-08:00",
+      "id": "evt_9ed73e6ba60df802",
+      "last_verified_at": "2026-12-19T14:07:45Z",
+      "neighborhood": null,
+      "official_url": "https://luma.com/757om85p",
+      "price_note": "Suggested donation $10; pay what you want; museum admission free",
+      "radar": false,
+      "source_name": "Gray Area",
+      "starts_at": "2026-12-20T12:00:00-08:00",
+      "tags": [
+        "cybernetics",
+        "media-archaeology",
+        "book-club",
+        "participatory"
+      ],
+      "title": "Cybersentics Book Club: Love Testers + Musée Mécanique Tour",
+      "why": "A Gray Area discussion of early attraction meters and dating algorithms, followed by hands-on trials in an arcade museum."
+    },
+    {
+      "all_day": false,
+      "city": "Oakland",
+      "ends_at": "2026-12-20T22:00:00-08:00",
+      "id": "evt_6a1d4f70f7951ac8",
+      "last_verified_at": "2026-12-19T14:07:45Z",
+      "neighborhood": null,
+      "official_url": "https://www.tickettailor.com/events/shapeshifterscinema/2587905",
+      "price_note": "$15 general; $13.50 Cinematheque or Shapeshifters members",
+      "radar": false,
+      "source_name": "Shapeshifters Cinema",
+      "starts_at": "2026-12-20T19:00:00-08:00",
+      "tags": [
+        "experimental-film",
+        "16mm",
+        "artist-run",
+        "moving-image"
+      ],
+      "title": "Reflections & Frames: Films by Pip Chodorov and Wei Gao",
+      "why": "Two traveling filmmakers move between 16 mm, Super 8, digital video, photography, and plant collaboration in an intimate Oakland room."
+    },
+    {
+      "all_day": false,
+      "city": "El Cerrito",
+      "ends_at": "2026-12-22T21:45:00-08:00",
+      "id": "evt_7fa1a752ac1206ea",
+      "last_verified_at": "2026-12-19T14:07:45Z",
+      "neighborhood": null,
+      "official_url": "https://bikeeastbay.org/event/bike-burgers-brews/2026-12-22/",
+      "price_note": null,
+      "radar": false,
+      "source_name": "Bike East Bay Group Rides Calendar",
+      "starts_at": "2026-12-22T17:45:00-08:00",
+      "tags": [
+        "bike-ride",
+        "community",
+        "night-ride",
+        "social"
+      ],
+      "title": "Bikes Burgers Brews",
+      "why": "A no-drop, all-rider-level East Bay night ride with a clear social compact: 15-25 miles, no wheelies, no stunting."
+    },
+    {
+      "all_day": false,
+      "city": "Oakland",
+      "ends_at": "2027-01-02T12:30:00-08:00",
+      "id": "evt_363a2f3a38c56026",
+      "last_verified_at": "2026-12-19T14:07:45Z",
+      "neighborhood": null,
+      "official_url": "https://jacklondonoakland.org/do/jack-londons-footsteps-tour-1",
+      "price_note": "Free; registration required; space is limited",
+      "radar": true,
+      "source_name": "Jack London Improvement District",
+      "starts_at": "2027-01-02T11:00:00-08:00",
+      "tags": [
+        "local-history",
+        "walking-tour",
+        "waterfront",
+        "free"
+      ],
+      "title": "Jack London's Footsteps Tour",
+      "why": "A historian-led, flat waterfront walk through Oakland's produce district, railroad and port history, and the less-obvious Jack London story."
+    },
+    {
+      "all_day": false,
+      "city": "San Francisco",
+      "ends_at": null,
+      "id": "evt_7363d1fc756aa0f2",
+      "last_verified_at": "2026-12-19T14:07:45Z",
+      "neighborhood": null,
+      "official_url": "https://grayarea.org/event/negativland-sue-c-significantly-less-deceptive/",
+      "price_note": null,
+      "radar": true,
+      "source_name": "Gray Area",
+      "starts_at": "2027-01-23T19:00:00-08:00",
+      "tags": [
+        "culture-jamming",
+        "live-cinema",
+        "sound-art",
+        "media-archaeology"
+      ],
+      "title": "Negativland + SUE-C: Significantly Less Deceptive",
+      "why": "The clearest Deliria2-adjacent pick: Negativland's culture-jamming joins SUE-C's handmade live cinema, with Laetitia Sonami opening."
+    },
+    {
+      "all_day": false,
+      "city": "Berkeley",
+      "ends_at": "2027-01-24T15:15:00-08:00",
+      "id": "evt_209726f0f9b66625",
+      "last_verified_at": "2026-12-19T14:07:45Z",
+      "neighborhood": null,
+      "official_url": "https://bampfa.org/event/roundtable-metropolis",
+      "price_note": "Free; tickets at admissions desk beginning at noon",
+      "radar": true,
+      "source_name": "BAMPFA",
+      "starts_at": "2027-01-24T13:00:00-08:00",
+      "tags": [
+        "media-archaeology",
+        "AI",
+        "film",
+        "public-discussion",
+        "free"
+      ],
+      "title": "Roundtable Discussion: Metropolis 1927/2027",
+      "why": "A media-archaeology reality check: six scholars use Metropolis to connect automation anxiety with AI studies, ecology, feminism, Marxism, and racialization."
+    }
+  ],
+  "generated_at": "2026-12-19T14:09:12Z",
+  "schema_version": 1,
+  "timezone": "America/Los_Angeles"
+}
