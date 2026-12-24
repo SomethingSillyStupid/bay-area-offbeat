@@ -2,199 +2,94 @@
   "events": [
     {
       "all_day": false,
-      "city": "San Francisco",
-      "ends_at": "2026-12-20T14:00:00-08:00",
-      "id": "evt_9ed73e6ba60df802",
-      "last_verified_at": "2026-12-20T14:06:31Z",
-      "neighborhood": "Pier 45",
-      "official_url": "https://luma.com/757om85p",
-      "price_note": "$10 suggested donation; museum admission is free; bring quarters.",
-      "radar": false,
-      "source_name": "Gray Area / Luma",
-      "starts_at": "2026-12-20T12:00:00-08:00",
-      "tags": [
-        "cybernetics",
-        "media archaeology",
-        "participatory",
-        "book club"
-      ],
-      "title": "Cybersentics Book Club: Love Testers + Musée Mécanique Tour",
-      "why": "A direct Deliria2-adjacent afternoon: read the history of love-testing machines, then try obsolete arcade compatibility devices together."
-    },
-    {
-      "all_day": false,
       "city": "Oakland",
-      "ends_at": null,
-      "id": "evt_e2dd78d2cf8ebdc2",
-      "last_verified_at": "2026-12-20T14:06:31Z",
+      "ends_at": "2026-12-28T14:00:00-08:00",
+      "id": "evt_c22abf38b2dbd411",
+      "last_verified_at": "2026-12-24T14:07:52Z",
       "neighborhood": null,
-      "official_url": "https://www.sfcinematheque.org/screening/reflections-frames/",
-      "price_note": "$15 general; $13.50 for Cinematheque or Shapeshifters members.",
+      "official_url": "https://eastbaycommunityspace.org/event/techno-ecstatic-movement-2/2026-12-28/",
+      "price_note": "Free",
       "radar": false,
-      "source_name": "San Francisco Cinematheque",
-      "starts_at": "2026-12-20T19:00:00-08:00",
+      "source_name": "East Bay Community Space",
+      "starts_at": "2026-12-28T13:00:00-08:00",
       "tags": [
-        "experimental film",
-        "16mm",
-        "artist in person",
-        "Oakland"
-      ],
-      "title": "Reflections & Frames",
-      "why": "Pip Chodorov and Wei Gao attend this 16mm, Super-8, and digital program of hand-processed film, photograms, music, and cinema at its perceptual edges."
-    },
-    {
-      "all_day": false,
-      "city": "El Cerrito",
-      "ends_at": "2026-12-22T21:45:00-08:00",
-      "id": "evt_7fa1a752ac1206ea",
-      "last_verified_at": "2026-12-20T14:06:31Z",
-      "neighborhood": "El Cerrito Del Norte BART",
-      "official_url": "https://bikeeastbay.org/event/bike-burgers-brews/2026-12-22/",
-      "price_note": null,
-      "radar": false,
-      "source_name": "Bike East Bay community calendar",
-      "starts_at": "2026-12-22T17:45:00-08:00",
-      "tags": [
-        "community ride",
-        "East Bay",
-        "cycling",
-        "social"
-      ],
-      "title": "Bikes Burgers Brews",
-      "why": "A no-drop, all-level East Bay social ride: 15–25 mostly flat miles with a grown-folks Tuesday-night crew and a 6 pm roll-out."
-    },
-    {
-      "all_day": false,
-      "city": "San Francisco",
-      "ends_at": null,
-      "id": "evt_ed6edadd97538690",
-      "last_verified_at": "2026-12-20T14:06:31Z",
-      "neighborhood": "Embarcadero Plaza",
-      "official_url": "https://www.sfcriticalmass.org/",
-      "price_note": null,
-      "radar": false,
-      "source_name": "San Francisco Critical Mass",
-      "starts_at": "2026-12-25T17:30:00-08:00",
-      "tags": [
-        "community ride",
-        "cycling",
+        "techno",
         "participatory",
-        "San Francisco"
+        "movement",
+        "free"
       ],
-      "title": "San Francisco Critical Mass",
-      "why": "A big, leaderless night ride on the last Friday: bring a bike and roll out with the city from Embarcadero Plaza."
-    },
-    {
-      "all_day": false,
-      "city": "Oakland",
-      "ends_at": "2026-12-27T19:00:00-08:00",
-      "id": "evt_7e4015ec6fc5f844",
-      "last_verified_at": "2026-12-20T14:06:31Z",
-      "neighborhood": null,
-      "official_url": "https://themade.org/en/event/event-tinker-nights-the-made-2026-12-27/",
-      "price_note": null,
-      "radar": false,
-      "source_name": "Museum of Art and Digital Entertainment",
-      "starts_at": "2026-12-27T17:00:00-08:00",
-      "tags": [
-        "hardware hacking",
-        "media archaeology",
-        "participatory",
-        "Oakland"
-      ],
-      "title": "Tinker Nights @ The MADE",
-      "why": "A hands-on Old Oakland evening spent opening up CRTs, consoles, and other electronic relics from the museum collection."
+      "title": "Techno Ecstatic Movement",
+      "why": "A free, walk-in Oakland experiment in improvised movement to techno: no choreography or correct answer, just body-led rhythm and an easy social reset."
     },
     {
       "all_day": false,
       "city": "Berkeley",
       "ends_at": "2027-01-01T13:00:00-08:00",
       "id": "evt_ffaba67f46fbb30c",
-      "last_verified_at": "2026-12-20T14:06:31Z",
+      "last_verified_at": "2026-12-24T14:07:52Z",
       "neighborhood": null,
       "official_url": "https://berkeleypaths.org/upcoming-events/2027/1/1/step-into-new-year",
       "price_note": null,
-      "radar": true,
+      "radar": false,
       "source_name": "Berkeley Path Wanderers Association",
       "starts_at": "2027-01-01T10:00:00-08:00",
       "tags": [
         "walking tour",
         "stairs",
-        "local history",
-        "Berkeley"
+        "urban nature",
+        "New Year"
       ],
       "title": "Step Into the New Year",
-      "why": "A New Year's Day climb through Berkeley stairways, Indian Rock, and the Rose Garden — architecture, paths, and a practical 1,000-foot reset."
+      "why": "A New Year's stairway ramble connecting Live Oak Park, Indian Rock, John Hinkel Park, and the Rose Garden, with a 4.5-mile route and optional vista extension."
     },
     {
       "all_day": false,
       "city": "Oakland",
-      "ends_at": "2027-01-02T12:30:00-08:00",
-      "id": "evt_363a2f3a38c56026",
-      "last_verified_at": "2026-12-20T14:06:31Z",
-      "neighborhood": "Jack London Square",
-      "official_url": "https://jacklondonoakland.org/do/jack-londons-footsteps-tour-1",
-      "price_note": "Free; registration required; space is limited.",
-      "radar": true,
-      "source_name": "Jack London Improvement District",
-      "starts_at": "2027-01-02T11:00:00-08:00",
-      "tags": [
-        "walking tour",
-        "local history",
-        "architecture",
-        "Oakland"
-      ],
-      "title": "Jack London's Footsteps Tour",
-      "why": "A free, reservation-required walk through the waterfront's rail, port, warehouse, and Jack London stories — a tidy historical Oakland afternoon."
-    },
-    {
-      "all_day": false,
-      "city": "Alameda",
-      "ends_at": "2027-01-09T15:30:00-08:00",
-      "id": "evt_3da3f4fc6ce9f0d8",
-      "last_verified_at": "2026-12-20T14:06:31Z",
+      "ends_at": "2027-01-07T21:30:00-08:00",
+      "id": "evt_49bdd945d372c795",
+      "last_verified_at": "2026-12-24T14:07:52Z",
       "neighborhood": null,
-      "official_url": "https://californiahistoricalradio.com/event/the-birth-of-the-san-francisco-sound-with-eric-dentler/",
-      "price_note": "Free–$10.",
-      "radar": true,
-      "source_name": "California Historical Radio Society",
-      "starts_at": "2027-01-09T13:30:00-08:00",
-      "tags": [
-        "media archaeology",
-        "music history",
-        "talk",
-        "Alameda"
-      ],
-      "title": "The Birth of the San Francisco Sound — Ralph Gleason and the Music Revolution",
-      "why": "An Alameda radio-history talk and Q&A tracing the Bay's pre-Summer-of-Love clubs, airwaves, critics, and music revolution."
-    },
-    {
-      "all_day": false,
-      "city": "San Francisco",
-      "ends_at": null,
-      "id": "evt_2f5918cbfa7b5dcb",
-      "last_verified_at": "2026-12-20T14:06:31Z",
-      "neighborhood": null,
-      "official_url": "https://grayarea.org/event/immersion-malka-spigel-colin-newman/",
+      "official_url": "https://www.tickettailor.com/events/shapeshifterscinema/2575816",
       "price_note": null,
       "radar": true,
-      "source_name": "Gray Area / Recombinant Media Labs",
-      "starts_at": "2027-01-14T19:30:00-08:00",
+      "source_name": "Shapeshifters Cinema",
+      "starts_at": "2027-01-07T19:00:00-08:00",
       "tags": [
-        "art-tech",
-        "experimental sound",
-        "spatial media",
-        "Gray Area"
+        "experimental music",
+        "expanded cinema",
+        "improvisation",
+        "Oakland"
       ],
-      "title": "RML Presents: Immersion — Malka Spigel and Colin Newman",
-      "why": "Recombinant Media Labs brings Wire and Minimal Compact's Malka Spigel and Colin Newman to Gray Area with Naut Humon's Spectrum Navigate opening."
+      "title": "Do-Over Music Series: Heft / Boisen / Hobbs / Caudillo / Glenn",
+      "why": "A compact collision of improvised voices, horns, strings, 16mm-derived visuals, and expanded cinema inside a DIY Oakland screening room."
+    },
+    {
+      "all_day": true,
+      "city": "Oakland",
+      "ends_at": null,
+      "id": "evt_f6b5c02da49f4320",
+      "last_verified_at": "2026-12-24T14:07:52Z",
+      "neighborhood": null,
+      "official_url": "https://mcam.oakland.northeastern.edu/about/material-frequencies/",
+      "price_note": null,
+      "radar": true,
+      "source_name": "Mills College Art Museum",
+      "starts_at": "2027-01-19T00:00:00-08:00",
+      "tags": [
+        "sound art",
+        "artist-made instruments",
+        "media archaeology",
+        "art and technology"
+      ],
+      "title": "Material Frequencies",
+      "why": "A deep Oakland survey of electroacoustic music, artist-made instruments, sonic sculpture, films, and archival material spanning the Bay's sound-art lineage."
     },
     {
       "all_day": false,
       "city": "San Francisco",
       "ends_at": null,
       "id": "evt_7363d1fc756aa0f2",
-      "last_verified_at": "2026-12-20T14:06:31Z",
+      "last_verified_at": "2026-12-24T14:07:52Z",
       "neighborhood": null,
       "official_url": "https://grayarea.org/event/negativland-sue-c-significantly-less-deceptive/",
       "price_note": null,
@@ -202,16 +97,58 @@
       "source_name": "Gray Area",
       "starts_at": "2027-01-23T19:00:00-08:00",
       "tags": [
-        "culture jamming",
+        "sound collage",
         "live cinema",
-        "media archaeology",
-        "Gray Area"
+        "media criticism",
+        "culture jamming"
       ],
       "title": "Negativland + SUE-C: Significantly Less Deceptive",
-      "why": "The cleanest direct hit: Negativland's culture jamming meets SUE-C's handmade live cinema, probing media, technology, perception, and collective reality."
+      "why": "A true Deliria-adjacent collision of culture jamming, sound collage, handmade live cinema, and media-reality skepticism, with Laetitia Sonami opening."
+    },
+    {
+      "all_day": false,
+      "city": "Oakland",
+      "ends_at": "2027-01-28T21:00:00-08:00",
+      "id": "evt_f6be3c7f1af26b7e",
+      "last_verified_at": "2026-12-24T14:07:52Z",
+      "neighborhood": null,
+      "official_url": "https://www.thingamajigs.org/programs/calendar/2027/1/28/thingamajigs-performance-group",
+      "price_note": "$10",
+      "radar": true,
+      "source_name": "Thingamajigs",
+      "starts_at": "2027-01-28T20:00:00-08:00",
+      "tags": [
+        "sound art",
+        "electronics",
+        "performative projection",
+        "experimental music"
+      ],
+      "title": "Thingamajigs Performance Group",
+      "why": "Made and found sounds, gesture, glass, reeds, electronics, and performative projection: a small-scale Oakland machine-and-vision ritual."
+    },
+    {
+      "all_day": false,
+      "city": "Alameda",
+      "ends_at": "2027-01-30T14:30:00-08:00",
+      "id": "evt_09b57c9be3acc1fe",
+      "last_verified_at": "2026-12-24T14:07:52Z",
+      "neighborhood": null,
+      "official_url": "https://californiahistoricalradio.com/event/skills-lab-diy-mic-rca-cable-workshop/",
+      "price_note": "$40; tools and materials included",
+      "radar": true,
+      "source_name": "California Historical Radio Society",
+      "starts_at": "2027-01-30T12:30:00-08:00",
+      "tags": [
+        "hands-on",
+        "audio tech",
+        "soldering",
+        "media archaeology"
+      ],
+      "title": "Skills Lab: DIY Mic & RCA Cable Workshop",
+      "why": "A beginner-friendly, hands-on audio-tech lab: solder RCA and XLR connections, learn shielding, and leave with cables you built yourself."
     }
   ],
-  "generated_at": "2026-12-20T14:08:44Z",
+  "generated_at": "2026-12-24T14:09:42Z",
   "schema_version": 1,
   "timezone": "America/Los_Angeles"
 }

@@ -1,0 +1,154 @@
+{
+  "events": [
+    {
+      "all_day": false,
+      "city": "Oakland",
+      "ends_at": "2026-12-28T14:00:00-08:00",
+      "id": "evt_c22abf38b2dbd411",
+      "last_verified_at": "2026-12-24T14:07:52Z",
+      "neighborhood": null,
+      "official_url": "https://eastbaycommunityspace.org/event/techno-ecstatic-movement-2/2026-12-28/",
+      "price_note": "Free",
+      "radar": false,
+      "source_name": "East Bay Community Space",
+      "starts_at": "2026-12-28T13:00:00-08:00",
+      "tags": [
+        "techno",
+        "participatory",
+        "movement",
+        "free"
+      ],
+      "title": "Techno Ecstatic Movement",
+      "why": "A free, walk-in Oakland experiment in improvised movement to techno: no choreography or correct answer, just body-led rhythm and an easy social reset."
+    },
+    {
+      "all_day": false,
+      "city": "Berkeley",
+      "ends_at": "2027-01-01T13:00:00-08:00",
+      "id": "evt_ffaba67f46fbb30c",
+      "last_verified_at": "2026-12-24T14:07:52Z",
+      "neighborhood": null,
+      "official_url": "https://berkeleypaths.org/upcoming-events/2027/1/1/step-into-new-year",
+      "price_note": null,
+      "radar": false,
+      "source_name": "Berkeley Path Wanderers Association",
+      "starts_at": "2027-01-01T10:00:00-08:00",
+      "tags": [
+        "walking tour",
+        "stairs",
+        "urban nature",
+        "New Year"
+      ],
+      "title": "Step Into the New Year",
+      "why": "A New Year's stairway ramble connecting Live Oak Park, Indian Rock, John Hinkel Park, and the Rose Garden, with a 4.5-mile route and optional vista extension."
+    },
+    {
+      "all_day": false,
+      "city": "Oakland",
+      "ends_at": "2027-01-07T21:30:00-08:00",
+      "id": "evt_49bdd945d372c795",
+      "last_verified_at": "2026-12-24T14:07:52Z",
+      "neighborhood": null,
+      "official_url": "https://www.tickettailor.com/events/shapeshifterscinema/2575816",
+      "price_note": null,
+      "radar": true,
+      "source_name": "Shapeshifters Cinema",
+      "starts_at": "2027-01-07T19:00:00-08:00",
+      "tags": [
+        "experimental music",
+        "expanded cinema",
+        "improvisation",
+        "Oakland"
+      ],
+      "title": "Do-Over Music Series: Heft / Boisen / Hobbs / Caudillo / Glenn",
+      "why": "A compact collision of improvised voices, horns, strings, 16mm-derived visuals, and expanded cinema inside a DIY Oakland screening room."
+    },
+    {
+      "all_day": true,
+      "city": "Oakland",
+      "ends_at": null,
+      "id": "evt_f6b5c02da49f4320",
+      "last_verified_at": "2026-12-24T14:07:52Z",
+      "neighborhood": null,
+      "official_url": "https://mcam.oakland.northeastern.edu/about/material-frequencies/",
+      "price_note": null,
+      "radar": true,
+      "source_name": "Mills College Art Museum",
+      "starts_at": "2027-01-19T00:00:00-08:00",
+      "tags": [
+        "sound art",
+        "artist-made instruments",
+        "media archaeology",
+        "art and technology"
+      ],
+      "title": "Material Frequencies",
+      "why": "A deep Oakland survey of electroacoustic music, artist-made instruments, sonic sculpture, films, and archival material spanning the Bay's sound-art lineage."
+    },
+    {
+      "all_day": false,
+      "city": "San Francisco",
+      "ends_at": null,
+      "id": "evt_7363d1fc756aa0f2",
+      "last_verified_at": "2026-12-24T14:07:52Z",
+      "neighborhood": null,
+      "official_url": "https://grayarea.org/event/negativland-sue-c-significantly-less-deceptive/",
+      "price_note": null,
+      "radar": true,
+      "source_name": "Gray Area",
+      "starts_at": "2027-01-23T19:00:00-08:00",
+      "tags": [
+        "sound collage",
+        "live cinema",
+        "media criticism",
+        "culture jamming"
+      ],
+      "title": "Negativland + SUE-C: Significantly Less Deceptive",
+      "why": "A true Deliria-adjacent collision of culture jamming, sound collage, handmade live cinema, and media-reality skepticism, with Laetitia Sonami opening."
+    },
+    {
+      "all_day": false,
+      "city": "Oakland",
+      "ends_at": "2027-01-28T21:00:00-08:00",
+      "id": "evt_f6be3c7f1af26b7e",
+      "last_verified_at": "2026-12-24T14:07:52Z",
+      "neighborhood": null,
+      "official_url": "https://www.thingamajigs.org/programs/calendar/2027/1/28/thingamajigs-performance-group",
+      "price_note": "$10",
+      "radar": true,
+      "source_name": "Thingamajigs",
+      "starts_at": "2027-01-28T20:00:00-08:00",
+      "tags": [
+        "sound art",
+        "electronics",
+        "performative projection",
+        "experimental music"
+      ],
+      "title": "Thingamajigs Performance Group",
+      "why": "Made and found sounds, gesture, glass, reeds, electronics, and performative projection: a small-scale Oakland machine-and-vision ritual."
+    },
+    {
+      "all_day": false,
+      "city": "Alameda",
+      "ends_at": "2027-01-30T14:30:00-08:00",
+      "id": "evt_09b57c9be3acc1fe",
+      "last_verified_at": "2026-12-24T14:07:52Z",
+      "neighborhood": null,
+      "official_url": "https://californiahistoricalradio.com/event/skills-lab-diy-mic-rca-cable-workshop/",
+      "price_note": "$40; tools and materials included",
+      "radar": true,
+      "source_name": "California Historical Radio Society",
+      "starts_at": "2027-01-30T12:30:00-08:00",
+      "tags": [
+        "hands-on",
+        "audio tech",
+        "soldering",
+        "media archaeology"
+      ],
+      "title": "Skills Lab: DIY Mic & RCA Cable Workshop",
+      "why": "A beginner-friendly, hands-on audio-tech lab: solder RCA and XLR connections, learn shielding, and leave with cables you built yourself."
+    }
+  ],
+  "generated_at": "2026-12-24T14:09:42Z",
+  "schema_version": 1,
+  "timezone": "America/Los_Angeles"
+}
