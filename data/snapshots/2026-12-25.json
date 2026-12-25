@@ -1,0 +1,154 @@
+{
+  "events": [
+    {
+      "all_day": false,
+      "city": "Oakland",
+      "ends_at": "2026-12-28T14:00:00-08:00",
+      "id": "evt_c22abf38b2dbd411",
+      "last_verified_at": "2026-12-25T14:08:06Z",
+      "neighborhood": null,
+      "official_url": "https://eastbaycommunityspace.org/event/techno-ecstatic-movement-2/2026-12-28/",
+      "price_note": "Free",
+      "radar": false,
+      "source_name": "East Bay Community Space",
+      "starts_at": "2026-12-28T13:00:00-08:00",
+      "tags": [
+        "participatory",
+        "techno",
+        "movement",
+        "free"
+      ],
+      "title": "Techno Ecstatic Movement",
+      "why": "A free, no-rules improvised techno movement meetup—the right kind of local, low-stakes way to try a participatory art-adjacent scene instead of just watching one."
+    },
+    {
+      "all_day": false,
+      "city": "Oakland",
+      "ends_at": "2027-01-03T14:00:00-08:00",
+      "id": "evt_90d656d21b2541e3",
+      "last_verified_at": "2026-12-25T14:08:06Z",
+      "neighborhood": null,
+      "official_url": "https://museumca.org/event/omca-architecture-walk-and-talk-6/2027-01-03/",
+      "price_note": "Free",
+      "radar": false,
+      "source_name": "Oakland Museum of California",
+      "starts_at": "2027-01-03T13:00:00-08:00",
+      "tags": [
+        "architecture",
+        "Oakland history",
+        "tour",
+        "free"
+      ],
+      "title": "OMCA Architecture Walk and Talk",
+      "why": "A free guided pass through Oakland's landmark museum and gardens, with the building's design and evolution doing the talking—particularly good if the Paramount tour scratched an architecture itch."
+    },
+    {
+      "all_day": false,
+      "city": "Oakland",
+      "ends_at": null,
+      "id": "evt_650707044513a590",
+      "last_verified_at": "2026-12-25T14:08:06Z",
+      "neighborhood": null,
+      "official_url": "https://shapeshifterscinema.com/",
+      "price_note": "$10; member discount available",
+      "radar": true,
+      "source_name": "Shapeshifters Cinema",
+      "starts_at": "2027-01-07T19:00:00-08:00",
+      "tags": [
+        "experimental music",
+        "expanded cinema",
+        "improvisation",
+        "DIY venue"
+      ],
+      "title": "Do-Over Music - Heft / Boisen / Hobbs / Caudillo / Glenn",
+      "why": "Five improvisers, expanded cinema, film loops, and live visual interventions in a 40-seat DIY microcinema: compact, properly strange Oakland programming."
+    },
+    {
+      "all_day": false,
+      "city": "San Francisco",
+      "ends_at": "2027-01-17T14:00:00-08:00",
+      "id": "evt_cd701bb9038bc118",
+      "last_verified_at": "2026-12-25T14:08:06Z",
+      "neighborhood": "Mission",
+      "official_url": "https://luma.com/bsi8o8ff",
+      "price_note": "Pay what you want; suggested $10",
+      "radar": true,
+      "source_name": "Gray Area / Cybersentics",
+      "starts_at": "2027-01-17T12:00:00-08:00",
+      "tags": [
+        "cybernetics",
+        "consciousness",
+        "book club",
+        "critical technology"
+      ],
+      "title": "Cybersentics Book Club: Madness & Civilization",
+      "why": "A dead-center benchmark room: Foucault, psychiatric power, cyborg theory, artists and technologists, with a real discussion rather than a generic future-of-AI panel."
+    },
+    {
+      "all_day": false,
+      "city": "San Francisco",
+      "ends_at": null,
+      "id": "evt_7363d1fc756aa0f2",
+      "last_verified_at": "2026-12-25T14:08:06Z",
+      "neighborhood": "Mission",
+      "official_url": "https://grayarea.org/event/negativland-sue-c-significantly-less-deceptive/",
+      "price_note": null,
+      "radar": true,
+      "source_name": "Gray Area",
+      "starts_at": "2027-01-23T19:00:00-08:00",
+      "tags": [
+        "culture jamming",
+        "live cinema",
+        "experimental music",
+        "media criticism"
+      ],
+      "title": "Negativland + SUE-C: Significantly Less Deceptive",
+      "why": "The clearest Deliria2-type hit here: culture-jamming sound collage, handmade live cinema, and a performance about mediated reality and how technology trains belief."
+    },
+    {
+      "all_day": false,
+      "city": "San Francisco",
+      "ends_at": "2027-01-27T22:00:00-08:00",
+      "id": "evt_3d4e13d92469e2df",
+      "last_verified_at": "2026-12-25T14:08:06Z",
+      "neighborhood": null,
+      "official_url": "https://blog.archive.org/event/2027-public-domain-film-contest-screening-party/",
+      "price_note": "$15 in person; free livestream available",
+      "radar": true,
+      "source_name": "Internet Archive",
+      "starts_at": "2027-01-27T18:00:00-08:00",
+      "tags": [
+        "public domain",
+        "experimental film",
+        "open web",
+        "media archaeology"
+      ],
+      "title": "2027 Public Domain Film Contest Screening & Party",
+      "why": "A public-domain screening party at the archive itself, where newly free material gets remixed into contemporary films—a live open-culture and media-archaeology room."
+    },
+    {
+      "all_day": false,
+      "city": "Alameda",
+      "ends_at": "2027-01-30T14:30:00-08:00",
+      "id": "evt_cebb4d4abee58a3b",
+      "last_verified_at": "2026-12-25T14:08:06Z",
+      "neighborhood": null,
+      "official_url": "https://californiahistoricalradio.com/event/skills-lab-diy-mic-rca-cable-workshop/",
+      "price_note": "$40; tools and materials included",
+      "radar": true,
+      "source_name": "California Historical Radio Society",
+      "starts_at": "2027-01-30T12:30:00-08:00",
+      "tags": [
+        "hands-on",
+        "audio technology",
+        "DIY electronics",
+        "media history"
+      ],
+      "title": "Skills Lab- DIY Mic & RCA Cable Workshop",
+      "why": "A genuinely hands-on analog-audio afternoon: learn and solder practical RCA/XLR cables, then leave with working gear rather than another audience badge."
+    }
+  ],
+  "generated_at": "2026-12-25T14:11:09Z",
+  "schema_version": 1,
+  "timezone": "America/Los_Angeles"
+}
