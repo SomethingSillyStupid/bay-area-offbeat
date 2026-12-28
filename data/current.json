@@ -2,50 +2,52 @@
   "events": [
     {
       "all_day": false,
-      "city": "Oakland",
-      "ends_at": "2027-01-01T20:00:00-08:00",
-      "id": "evt_1d7a70d99b3b69f1",
-      "last_verified_at": "2026-12-27T14:06:47Z",
-      "neighborhood": "Lake Merritt",
-      "official_url": "https://bikeeastbay.org/event/red-bike-and-green-oakland-first-fridays-rides-2026/2027-01-01/",
+      "city": "Berkeley",
+      "ends_at": "2027-01-01T13:00:00-08:00",
+      "id": "evt_ffaba67f46fbb30c",
+      "last_verified_at": "2026-12-28T14:06:00Z",
+      "neighborhood": null,
+      "official_url": "https://berkeleypaths.org/upcoming-events/2027/1/1/step-into-new-year",
       "price_note": null,
       "radar": false,
-      "source_name": "Bike East Bay",
-      "starts_at": "2027-01-01T18:00:00-08:00",
+      "source_name": "Berkeley Path Wanderers Association",
+      "starts_at": "2027-01-01T10:00:00-08:00",
       "tags": [
-        "community ride",
-        "cycling",
-        "East Bay"
+        "walk",
+        "stairways",
+        "outdoors",
+        "local history"
       ],
-      "title": "Red Bike and Green, Oakland First Fridays rides 2026",
-      "why": "A sociable Oakland ride with stops to refresh and connect, rooted in Black solidarity and open to all bicycles."
+      "title": "Step Into the New Year",
+      "why": "A January 1 ramble up Berkeley stairways and paths to Indian Rock, John Hinkel Park, and the Rose Garden."
     },
     {
       "all_day": false,
       "city": "Berkeley",
       "ends_at": "2027-01-02T22:00:00-08:00",
       "id": "evt_57b441cc68b09665",
-      "last_verified_at": "2026-12-27T14:06:47Z",
+      "last_verified_at": "2026-12-28T14:06:00Z",
       "neighborhood": null,
       "official_url": "https://bikeeastbay.org/event/hoot-fundraiser-for-cycling-without-age/",
-      "price_note": "$25 advance; $30 at the door",
+      "price_note": "$25 advance / $30 door",
       "radar": false,
-      "source_name": "Bike East Bay",
+      "source_name": "Cycling Without Age / Bike East Bay",
       "starts_at": "2027-01-02T19:00:00-08:00",
       "tags": [
-        "community music",
         "cycling",
-        "benefit"
+        "live music",
+        "community",
+        "fundraiser"
       ],
       "title": "HOOT! Fundraiser for Cycling Without Age",
-      "why": "Twenty local musicians play bike songs in a Berkeley benefit supporting trishaw outings and social connection for local elders."
+      "why": "Twenty local musicians turn bicycle songs into a Hootenanny supporting accessible outdoor rides for local elders."
     },
     {
       "all_day": false,
       "city": "Oakland",
       "ends_at": "2027-01-03T14:00:00-08:00",
       "id": "evt_90d656d21b2541e3",
-      "last_verified_at": "2026-12-27T14:06:47Z",
+      "last_verified_at": "2026-12-28T14:06:00Z",
       "neighborhood": null,
       "official_url": "https://museumca.org/event/omca-architecture-walk-and-talk-6/2027-01-03/",
       "price_note": "Free; no reservation required",
@@ -54,21 +56,41 @@
       "starts_at": "2027-01-03T13:00:00-08:00",
       "tags": [
         "architecture",
-        "guided walk",
-        "Oakland history",
-        "free"
+        "guided tour",
+        "Oakland history"
       ],
       "title": "OMCA Architecture Walk and Talk",
-      "why": "A free guided way into OMCA's landmark building and gardens, with people who know its design history firsthand."
+      "why": "A free one-hour guided look at OMCA's landmark building and gardens with the Council on Architecture."
+    },
+    {
+      "all_day": false,
+      "city": "Alameda",
+      "ends_at": "2027-01-07T20:30:00-08:00",
+      "id": "evt_832fdf771d264f31",
+      "last_verified_at": "2026-12-28T14:06:00Z",
+      "neighborhood": null,
+      "official_url": "https://www.factionbrewing.com/events/2027/1/7/profs-and-pints",
+      "price_note": "$13.50 advance + fees; $17 door ($15 student)",
+      "radar": false,
+      "source_name": "Faction Brewing / Profs and Pints",
+      "starts_at": "2027-01-07T18:00:00-08:00",
+      "tags": [
+        "folklore",
+        "monster studies",
+        "talk",
+        "mythology"
+      ],
+      "title": "Profs and Pints: A Night of Werewolves",
+      "why": "A properly odd monster-history lecture tracing werewolf belief from ancient shapeshifting cults to the present."
     },
     {
       "all_day": false,
       "city": "San Francisco",
-      "ends_at": "2027-01-15T21:00:00-08:00",
-      "id": "evt_51466953757e6e9c",
-      "last_verified_at": "2026-12-27T14:06:47Z",
+      "ends_at": null,
+      "id": "evt_2bbf6441faad5832",
+      "last_verified_at": "2026-12-28T14:06:00Z",
       "neighborhood": null,
-      "official_url": "https://grayarea.org/event/john-maureen-james-scott-chowning/",
+      "official_url": "https://tickets.grayarea.org/events/01a27615-d05f-4687-d4dd-30bbcbe9d782",
       "price_note": null,
       "radar": true,
       "source_name": "Gray Area",
@@ -76,77 +98,34 @@
       "tags": [
         "computer music",
         "electronic music",
-        "live AV",
-        "sound art"
+        "live performance"
       ],
-      "title": "John M., Maureen and James Scott Chowning: An Evening of Electronic Music",
-      "why": "A rare computer-music lineage night: John M. Chowning's foundational works plus James Scott Chowning's live AV debut."
-    },
-    {
-      "all_day": false,
-      "city": "San Francisco",
-      "ends_at": "2027-01-19T21:00:00-08:00",
-      "id": "evt_ee310d22b5d64a12",
-      "last_verified_at": "2026-12-27T14:06:47Z",
-      "neighborhood": null,
-      "official_url": "https://grayarea.org/event/exhibition-a-bestiary-of-vanishings/",
-      "price_note": null,
-      "radar": true,
-      "source_name": "Gray Area",
-      "starts_at": "2027-01-19T18:00:00-08:00",
-      "tags": [
-        "bioart",
-        "interactive installation",
-        "new media",
-        "distributed intelligence"
-      ],
-      "title": "A Bestiary of Vanishings: Opening Reception",
-      "why": "A sci-fi bioart opening with living 3D-bioprinted sculptures, a three-channel interactive game, and a Rhizome conversation on distributed intelligence."
+      "title": "John M., Maureen and James Scott Chowning",
+      "why": "Pioneering computer music meets a debut electronic project for a rare cross-generational electronic-music bill."
     },
     {
       "all_day": false,
       "city": "San Francisco",
       "ends_at": null,
-      "id": "evt_7363d1fc756aa0f2",
-      "last_verified_at": "2026-12-27T14:06:47Z",
+      "id": "evt_8fdbd4afb1bfa4ac",
+      "last_verified_at": "2026-12-28T14:06:00Z",
       "neighborhood": null,
-      "official_url": "https://grayarea.org/event/negativland-sue-c-significantly-less-deceptive/",
+      "official_url": "https://tickets.grayarea.org/events/01a256fc-3710-e40d-d21d-9d1cea9b86c5",
       "price_note": null,
       "radar": true,
       "source_name": "Gray Area",
       "starts_at": "2027-01-23T19:00:00-08:00",
       "tags": [
-        "culture jamming",
+        "sound collage",
         "live cinema",
-        "media art",
-        "sound collage"
+        "culture jamming",
+        "media criticism"
       ],
       "title": "Negativland + SUE-C: Significantly Less Deceptive",
-      "why": "A core Deliria2-style collision of culture jamming, handmade live cinema, sound collage, misinformation, and collective perception."
-    },
-    {
-      "all_day": false,
-      "city": "San Francisco",
-      "ends_at": "2027-01-27T22:00:00-08:00",
-      "id": "evt_3d4e13d92469e2df",
-      "last_verified_at": "2026-12-27T14:06:47Z",
-      "neighborhood": null,
-      "official_url": "https://blog.archive.org/event/2027-public-domain-film-contest-screening-party/",
-      "price_note": "$15",
-      "radar": true,
-      "source_name": "Internet Archive",
-      "starts_at": "2027-01-27T18:00:00-08:00",
-      "tags": [
-        "public domain",
-        "experimental film",
-        "media archaeology",
-        "open culture"
-      ],
-      "title": "2027 Public Domain Film Contest Screening & Party",
-      "why": "A red-carpet screening for winning public-domain shorts at the Archive's Great Room: creative reuse and media memory in the same room."
+      "why": "Live sound collage and handmade real-time cinema aimed directly at media machinery, belief systems, and collective reality."
     }
   ],
-  "generated_at": "2026-12-27T14:07:33Z",
+  "generated_at": "2026-12-28T14:06:59Z",
   "schema_version": 1,
   "timezone": "America/Los_Angeles"
 }

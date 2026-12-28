@@ -1,0 +1,131 @@
+{
+  "events": [
+    {
+      "all_day": false,
+      "city": "Berkeley",
+      "ends_at": "2027-01-01T13:00:00-08:00",
+      "id": "evt_ffaba67f46fbb30c",
+      "last_verified_at": "2026-12-28T14:06:00Z",
+      "neighborhood": null,
+      "official_url": "https://berkeleypaths.org/upcoming-events/2027/1/1/step-into-new-year",
+      "price_note": null,
+      "radar": false,
+      "source_name": "Berkeley Path Wanderers Association",
+      "starts_at": "2027-01-01T10:00:00-08:00",
+      "tags": [
+        "walk",
+        "stairways",
+        "outdoors",
+        "local history"
+      ],
+      "title": "Step Into the New Year",
+      "why": "A January 1 ramble up Berkeley stairways and paths to Indian Rock, John Hinkel Park, and the Rose Garden."
+    },
+    {
+      "all_day": false,
+      "city": "Berkeley",
+      "ends_at": "2027-01-02T22:00:00-08:00",
+      "id": "evt_57b441cc68b09665",
+      "last_verified_at": "2026-12-28T14:06:00Z",
+      "neighborhood": null,
+      "official_url": "https://bikeeastbay.org/event/hoot-fundraiser-for-cycling-without-age/",
+      "price_note": "$25 advance / $30 door",
+      "radar": false,
+      "source_name": "Cycling Without Age / Bike East Bay",
+      "starts_at": "2027-01-02T19:00:00-08:00",
+      "tags": [
+        "cycling",
+        "live music",
+        "community",
+        "fundraiser"
+      ],
+      "title": "HOOT! Fundraiser for Cycling Without Age",
+      "why": "Twenty local musicians turn bicycle songs into a Hootenanny supporting accessible outdoor rides for local elders."
+    },
+    {
+      "all_day": false,
+      "city": "Oakland",
+      "ends_at": "2027-01-03T14:00:00-08:00",
+      "id": "evt_90d656d21b2541e3",
+      "last_verified_at": "2026-12-28T14:06:00Z",
+      "neighborhood": null,
+      "official_url": "https://museumca.org/event/omca-architecture-walk-and-talk-6/2027-01-03/",
+      "price_note": "Free; no reservation required",
+      "radar": false,
+      "source_name": "Oakland Museum of California",
+      "starts_at": "2027-01-03T13:00:00-08:00",
+      "tags": [
+        "architecture",
+        "guided tour",
+        "Oakland history"
+      ],
+      "title": "OMCA Architecture Walk and Talk",
+      "why": "A free one-hour guided look at OMCA's landmark building and gardens with the Council on Architecture."
+    },
+    {
+      "all_day": false,
+      "city": "Alameda",
+      "ends_at": "2027-01-07T20:30:00-08:00",
+      "id": "evt_832fdf771d264f31",
+      "last_verified_at": "2026-12-28T14:06:00Z",
+      "neighborhood": null,
+      "official_url": "https://www.factionbrewing.com/events/2027/1/7/profs-and-pints",
+      "price_note": "$13.50 advance + fees; $17 door ($15 student)",
+      "radar": false,
+      "source_name": "Faction Brewing / Profs and Pints",
+      "starts_at": "2027-01-07T18:00:00-08:00",
+      "tags": [
+        "folklore",
+        "monster studies",
+        "talk",
+        "mythology"
+      ],
+      "title": "Profs and Pints: A Night of Werewolves",
+      "why": "A properly odd monster-history lecture tracing werewolf belief from ancient shapeshifting cults to the present."
+    },
+    {
+      "all_day": false,
+      "city": "San Francisco",
+      "ends_at": null,
+      "id": "evt_2bbf6441faad5832",
+      "last_verified_at": "2026-12-28T14:06:00Z",
+      "neighborhood": null,
+      "official_url": "https://tickets.grayarea.org/events/01a27615-d05f-4687-d4dd-30bbcbe9d782",
+      "price_note": null,
+      "radar": true,
+      "source_name": "Gray Area",
+      "starts_at": "2027-01-15T18:30:00-08:00",
+      "tags": [
+        "computer music",
+        "electronic music",
+        "live performance"
+      ],
+      "title": "John M., Maureen and James Scott Chowning",
+      "why": "Pioneering computer music meets a debut electronic project for a rare cross-generational electronic-music bill."
+    },
+    {
+      "all_day": false,
+      "city": "San Francisco",
+      "ends_at": null,
+      "id": "evt_8fdbd4afb1bfa4ac",
+      "last_verified_at": "2026-12-28T14:06:00Z",
+      "neighborhood": null,
+      "official_url": "https://tickets.grayarea.org/events/01a256fc-3710-e40d-d21d-9d1cea9b86c5",
+      "price_note": null,
+      "radar": true,
+      "source_name": "Gray Area",
+      "starts_at": "2027-01-23T19:00:00-08:00",
+      "tags": [
+        "sound collage",
+        "live cinema",
+        "culture jamming",
+        "media criticism"
+      ],
+      "title": "Negativland + SUE-C: Significantly Less Deceptive",
+      "why": "Live sound collage and handmade real-time cinema aimed directly at media machinery, belief systems, and collective reality."
+    }
+  ],
+  "generated_at": "2026-12-28T14:06:59Z",
+  "schema_version": 1,
+  "timezone": "America/Los_Angeles"
+}
